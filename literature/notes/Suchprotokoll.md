@@ -65,7 +65,7 @@ Der Fokus der Arbeit soll voraussichtlich auf fehlenden Merkmalswerten bleiben;
 Forschungsfragen und Versuchsdesign sind unverändert. Historische Suchläufe
 bleiben unverändert dokumentiert.
 
-**Diskussionsentwurf, nicht durchgeführt oder freigegeben:**
+**Erster Diskussionsentwurf vom 27.11., nicht durchgeführt oder freigegeben:**
 
 ```text
 ("TabPFN" OR "tabular foundation model" OR "tabular foundation models")
@@ -78,6 +78,69 @@ Die Begriffe zu Datenqualität und Rauschen sind keine Synonyme für fehlende
 Werte; entsprechende Treffer werden zunächst als möglicher Kontext getrennt
 geprüft. Der Entwurf ist an die jeweilige Datenbank und deren Suchfelder
 anzupassen; seine Treffermenge und Syntax sind noch nicht getestet.
+
+### 3.0 Abgleich der Suchbegriffe mit Ausgangsarbeiten
+
+Stand 30.11.2026 (Rechner nicht angegeben): Titel und Abstracts ausgewählter
+lokal vorliegender Ausgangsarbeiten wurden zur Begriffsfindung überprüft.
+Das ist kein Test der Datenbanksuche und keine vollständige Auswertung der
+Arbeiten. Seitenangaben beziehen sich auf die jeweils verlinkte lokale Fassung.
+
+| Ausgangsarbeit und Fundstelle | Begriffe im Titel oder Abstract | Bedeutung für den Suchentwurf |
+|---|---|---|
+| [Zaimoğlu, S. 1](../07_Missing_Data_und_Imputation/Evaluation_of_TabPFNs_Performance_Consistency_Under_Controlled_MCAR_Conditions_A_Tabular_Classification_Analysis.pdf) | `TabPFN`, `missing values`, `missing data`, `missingness`, `imputation`, `MCAR` | Modell und mehrere Bezeichnungen beziehungsweise Behandlungen stützen den TFM- und Missingness-Block. |
+| [Perez-Lebel et al., Author Accepted Manuscript, S. 1](../07_Missing_Data_und_Imputation/Perez-Lebel_2022_Benchmarking_missing-values_arXiv2202.10580v1.pdf) | `gradient-boosted trees`, `missing values`, `imputation`, `benchmark` | Der bisherige GB-Block deckt `gradient-boosted trees` nicht ausdrücklich ab; auch Bindestrichvarianten testen. |
+| [Luo et al., TIME, S. 1–2](../07_Missing_Data_und_Imputation/2506.00813v1.pdf) | `TabPFN`, `tabular foundation model`, `missing values`, `missing data` | Stützt den Modellsuchblock; die Eignung der multimodalen Arbeit für FF1 ist getrennt zu prüfen. |
+| [TabImpute, ältere anonyme Fassung, S. 1](../07_Missing_Data_und_Imputation/7944_TabImpute_Accurate_and_Fa.pdf) | `TabPFN`, `tabular foundation model`, `missing data`, `imputation`, `missingness` | Stützt den TFM-/Missingness-Block. Es ist nicht die im Exposé genannte Fassung v6; Rekonstruktionsgüte und nachgelagerte Vorhersage getrennt prüfen. |
+| [Hollmann et al., TabPFN v1, S. 1](../02_TabPFN_Kernmodelle/3_TabPFN_A.pdf) | `TabPFN`, `Prior-Data Fitted Network`, `boosted trees`, `missing values` | Zeigt weitere Modellbezeichnungen; `missing values` allein kann auch Studien ohne fehlende Eingaben finden, hier „without missing values“. |
+| [Hu und Ghelichi, S. 1](../04_Merkmalszahl_und_Selektion/8_Noise%20Immunity.pdf) | `TabPFN`, `tabular foundation models`, `data quality`, `label noise`, `noise` | Möglicher Kontext für die breitere Datenqualitätssuche; Labelrauschen ist nicht gleich fehlenden Merkmalswerten. |
+
+`classification` und `benchmark` sind mögliche Zusatzfilter, aber keine
+Synonyme für Modellansätze oder fehlende Werte. Würden sie verpflichtend
+verknüpft, könnten passende Arbeiten ohne diese Wörter entfallen. MCAR, MAR
+und MNAR sind Fehlmechanismen, keine Synonyme; insbesondere das kurze `MAR`
+kann auch anders verwendet werden. Ihre zusätzliche Suche ist bei Bedarf
+gezielt zu prüfen. Konkrete Datenbank-Syntax, Suchfelder, Wortformen und
+Trefferzahlen bleiben vorläufig ungeprüft.
+
+**Überarbeiteter Diskussionsvorschlag für den Betreuer, nicht durchgeführt:**
+Die beiden Kernstränge trennen, um Arbeiten zu einem Modellansatz nicht durch
+die Pflicht zur Nennung des anderen auszuschließen. Die Bindestrichvariante
+bei `gradient-boosted trees` ist ausdrücklich aufgenommen; wie die jeweilige
+Datenbank sie interpretiert, muss getestet werden.
+
+TFM und fehlende Werte:
+
+```text
+("TabPFN" OR "tabular foundation model" OR "tabular foundation models"
+ OR "prior-data fitted")
+AND
+("missing values" OR "missing data" OR "missingness"
+ OR "incomplete data" OR "imputation")
+```
+
+Gradient Boosting und fehlende Werte:
+
+```text
+("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees"
+ OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")
+AND
+("missing values" OR "missing data" OR "missingness"
+ OR "incomplete data" OR "imputation")
+```
+
+Weitere Datenqualität als gesonderter Kontext:
+
+```text
+("TabPFN" OR "tabular foundation model" OR "tabular foundation models")
+AND
+("data quality" OR "noisy data" OR "noise" OR "label noise")
+```
+
+Die drei Vorschläge sind keine endgültige Auswahl und nicht als durchgeführte
+Suchen im Log einzutragen. Bei der Erprobung bekannte Ausgangsarbeiten und
+unerwünschte Treffer prüfen, Feldwahl und tatsächliche Eingabe dokumentieren
+und Begriffe bei Bedarf begründet anpassen.
 
 ### 3.1 Start in Google Scholar
 

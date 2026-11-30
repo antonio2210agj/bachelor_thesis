@@ -3,7 +3,7 @@
 Fortlaufend gepflegter Stand der Bachelorarbeit. Dauerhafte Arbeitsregeln stehen
 in [.github/copilot-instructions.md](.github/copilot-instructions.md).
 
-Zuletzt aktualisiert: 27. November 2026 (Rechner nicht angegeben). Erstfassung am Laptop aus dem
+Zuletzt aktualisiert: 30. November 2026 (Rechner nicht angegeben). Erstfassung am Laptop aus dem
 Inhalt des Repositorys erstellt; danach um den Stand aus dem PC-Chat ergänzt.
 
 ## Eckdaten
@@ -75,9 +75,12 @@ Mit dem Betreuer zu klären:
 
 ### Literaturanalyse (FF1)
 
-- Stand 27.11.2026: Die erste Suchrunde in Google Scholar, arXiv und IEEE
+- Stand 30.11.2026: Die erste Suchrunde in Google Scholar, arXiv und IEEE
   Xplore ist dokumentiert; nach dem Betreuungsgespräch soll ein gebündelter
-  Suchstring für Montag vorbereitet werden. Einzelangaben,
+  Suchstring für Montag vorbereitet werden. Suchbegriffe wurden anhand
+  ausgewählter lokaler Ausgangsarbeiten geprüft; drei datenbankunabhängige,
+  noch nicht getestete Diskussionsentwürfe stehen im Suchprotokoll,
+  Abschnitt 3.0. Einzelangaben,
   Trefferlisten, Überschneidungen und ungeklärten Angaben stehen im
   [Suchprotokoll](literature/notes/Suchprotokoll.md), Abschnitt 7.
   Insbesondere sind bei arXiv S1a der Sichtungsbereich und bei IEEE S1a
@@ -270,6 +273,7 @@ Der Lehrstuhl verlangt, die Nutzung von KI-Tools im Anhang anzugeben.
 | 25.11.2026 | GitHub Copilot in VS Code (PC) | Weitere arXiv-Suchläufe und IEEE-S1a anhand von Nutzerangaben und Exporten dokumentiert, Abstracts vorläufig eingeordnet, Zotero-/RIS-Ablage organisiert, Datenbankzugang und Suchoberflächen erläutert; Suchprotokoll und Projektstand gestrafft. Suche und Auswahl durch den Nutzer; Volltextprüfung offen |
 | 25.11.2026 | GitHub Copilot in VS Code (PC) | Weitere IEEE-Exporte und Sichtungsangaben dokumentiert, Abstracts vorläufig eingeordnet, ergänzende Suchläufe vorgeschlagen und eine bearbeitbare Gesprächsunterlage mit PDF für den Betreuungstermin erstellt |
 | 25.11.2026 | GitHub Copilot in VS Code (PC) | Auf Nutzerwunsch die erste Suchrunde als vorläufig beendet dokumentiert, lokale RIS-Exporte anhand von DOI und Titeln auf Überschneidungen geprüft und die Gesprächsunterlage aktualisiert; keine Zotero-Einträge gelöscht oder zusammengeführt |
+| 30.11.2026 | GitHub Copilot in VS Code (Rechner nicht angegeben) | Suchbegriffe anhand von Titel und Abstract ausgewählter lokaler Ausgangsarbeiten mit Fundstellen abgeglichen und Entwürfe für die Rücksprache überarbeitet; keine Datenbanksuche durchgeführt |
 
 Frühere Nutzung (Recherche, Exposé, Pilotcode) bitte nachtragen.
 
