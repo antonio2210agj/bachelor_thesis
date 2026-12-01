@@ -3,7 +3,7 @@
 Fortlaufend gepflegter Stand der Bachelorarbeit. Dauerhafte Arbeitsregeln stehen
 in [.github/copilot-instructions.md](.github/copilot-instructions.md).
 
-Zuletzt aktualisiert: 30. November 2026 (Rechner nicht angegeben). Erstfassung am Laptop aus dem
+Zuletzt aktualisiert: 1. Dezember 2026 (PC). Erstfassung am Laptop aus dem
 Inhalt des Repositorys erstellt; danach um den Stand aus dem PC-Chat ergänzt.
 
 ## Eckdaten
@@ -13,7 +13,7 @@ Inhalt des Repositorys erstellt; danach um den Stand aus dem PC-Chat ergänzt.
 | Abgabedatum laut `writing/thesis/main.tex` | 16. Februar 2027 |
 | Erstgutachter | Prof. Dr. Stefan Schönig |
 | Betreuer | Maximilian Metzner |
-| Letzter Stand beim Betreuer | Gespräch am 27. November 2026 laut Nutzer erfolgt; Suchstring bis Montag zusenden |
+| Letzter Stand beim Betreuer | Schriftliche Rückmeldung zu den zugesandten Suchstrings (vom Nutzer am 01.12.2026 mitgeteilt): Überarbeitung nötig; überarbeitete Version mit Trefferzahl je Datenbank und Abfragedatum zusenden |
 | Nächster Betreuertermin | noch nicht angegeben |
 | Seitenbudget laut Kapitelgerüst | ca. 40 Seiten ohne Anhang (4, 7, 6, 6, 9, 6, 2); „40 oder so“ ist eine Angabe des Nutzers vom 19.11.2026, keine belegte Lehrstuhlvorgabe |
 | Phase | Literaturanalyse (FF1) beginnt; Kapitel sind Gerüste ohne Text |
@@ -33,6 +33,8 @@ Inhalt des Repositorys erstellt; danach um den Stand aus dem PC-Chat ergänzt.
 | 19.11.2026 | Ältere Begleitdokumente (`notizen.md`, Exposé-Evaluationen, Verbesserungstipps, Cooper-Notiz, Gesprächscheckliste) bewusst gelöscht; sie gelten nicht mehr | Nutzer, PC |
 | 23.11.2026 | Neue Literaturrecherche von Grund auf dokumentieren; vorhandene Literatur bleibt Bestand und wird nach denselben Kriterien geprüft oder mit getrennt dokumentiertem Fundweg ergänzt. Suchprotokoll am 25.11. entsprechend angepasst | Nutzer, PC |
 | 27.11.2026 | Rückmeldung aus dem Betreuungsgespräch laut Nutzer: mehr Datenbanken nutzen, Suchbegriffe stärker mit AND/OR bündeln und möglicherweise weitere Datenqualitätsmerkmale bei TabPFN berücksichtigen; Suchstring am Montag, 30.11., zusenden. Konkrete zusätzliche Datenbanken sind noch nicht genannt. Nutzer nennt „noisy data“ und „data quality“ als Anhaltspunkte und möchte voraussichtlich den Arbeitsfokus auf fehlende Werte beibehalten; breitere Recherche zur Einordnung und Abgrenzung. Forschungsfragen und Versuchsdesign unverändert | Nutzer, Rechner nicht angegeben |
+| 01.12.2026 | Schriftliche Rückmeldung des Betreuers zu den Suchstrings (vom Nutzer mitgeteilt): Umfang zu gering; Block für fehlende Werte in beiden Strings gleich; MCAR aufnehmen; Modellblöcke mit AND statt OR verknüpfen; DBLP aufnehmen, Google Scholar nur ergänzend; Suchzeitraum und Umgang mit grauer Literatur angeben; Strings anwenden und Trefferzahl je Datenbank mit Abfragedatum zusenden; danach Vorwärts- und Rückwärtssuche; alte Einzelsuchen als kurze Vorrecherche beschreiben | Betreuer über Nutzer, PC |
+| 01.12.2026 | Hauptsuche: AND-Kernsuche (TFM AND GB AND fehlende Werte) plus je ein Einzelstrang für TFM und GB; Zeitraum TFM-Strang und Kernsuche ab 2022, GB-Strang ab 2017, jeweils bis Abfragedatum. Vorschlag, vom Betreuer noch nicht bestätigt. Einzelheiten im Suchprotokoll, Abschnitt 3.0a | Nutzer, PC |
 | 20.11.2026 | Zitierstil IEEE nach den Lehrstuhlfolien; `main.tex` von `style=lncs` auf `style=ieee` umgestellt (Abweichung von der Lehrstuhlvorlage, vom Nutzer entschieden) | Nutzer, Laptop |
 | 20.11.2026 | Rechenläufe des Hauptversuchs nur am PC; Laptop für Recherche, Schreiben und kurze Tests | Nutzer, Laptop |
 | 20.11.2026 | Literaturanalyse: zuerst alle relevanten Arbeiten breit sammeln und jede Suche protokollieren, dann anhand der Ein- und Ausschlusskriterien reduzieren; die Konzeptmatrix bleibt, weil das Exposé sie zusagt | Nutzer, Laptop |
@@ -66,15 +68,26 @@ Vom Nutzer zu entscheiden (Vorschläge vom 19.11.2026, PC, noch unbeantwortet):
 
 Mit dem Betreuer zu klären:
 
-- Datenbanken: Das Exposé nennt Google Scholar, arXiv und Zitationssuche;
-  IEEE Xplore wird ebenfalls genutzt, ACM Digital Library und AISeL sind
-  mögliche Ergänzungen. Scopus ist derzeit nicht zugänglich. Eine Auswahl
-  festlegen und beide Dokumente angleichen.
+- Datenbanken: Der Betreuer verlangt DBLP und Google Scholar nur ergänzend
+  (Rückmeldung, mitgeteilt am 01.12.2026). Vorgeschlagen sind außerdem arXiv,
+  IEEE Xplore, ACM Digital Library, Web of Science, EBSCO und AISeL; seine
+  Bestätigung dieser Liste steht aus. Scopus ist derzeit nicht zugänglich.
+  Das Exposé nennt nur Google Scholar, arXiv und Zitationssuche; nach der
+  Bestätigung beide Dokumente angleichen.
+- Suchzeitraum (TFM ab 2022, GB ab 2017), Umgang mit grauer Literatur und die
+  Rolle der Begriffe zur Datenqualität (streichen oder getrennte Kontextsuche):
+  Vorschläge im Suchprotokoll, Abschnitt 3.0a.
 
 ## Stand der Arbeitspakete
 
 ### Literaturanalyse (FF1)
 
+- Stand 01.12.2026 (PC): Der Betreuer hält die zugesandten Suchstrings für
+  nicht ausreichend. Die überarbeitete Hauptsuche (drei Blöcke, Suchen H1 bis
+  H3, Zeitraum, graue Literatur, Datenbanken) steht als Vorschlag im
+  [Suchprotokoll](literature/notes/Suchprotokoll.md), Abschnitte 3.0a und 4.
+  Noch keine dieser Suchen ist durchgeführt; die Trefferübersicht ist leer.
+  Die Einzelsuchen vom 25.11. gelten als explorative Vorrecherche.
 - Stand 30.11.2026: Die erste Suchrunde in Google Scholar, arXiv und IEEE
   Xplore ist dokumentiert; nach dem Betreuungsgespräch soll ein gebündelter
   Suchstring für Montag vorbereitet werden. Suchbegriffe wurden anhand
@@ -221,9 +234,12 @@ Fragen an den Betreuer:
 
 ## Nächste Schritte
 
-1. Gebündelten Suchstring für den Betreuer bis 30.11. vorbereiten; zusätzliche
-   Datenqualitätsmerkmale und deren Rolle klären. Forschungsfragen und
-   Versuchsdesign nicht ohne Rücksprache ändern.
+1. Hauptsuche H1 bis H3 in den Datenbanken anwenden (Suchprotokoll,
+   Abschnitt 3.0a): Zugang zu Web of Science, EBSCO und AISeL über das DBIS
+   prüfen, DBLP-Syntax nachlesen, je Datenbank Eingabe, Suchfelder,
+   Zeitraumfilter, Trefferzahl und Abfragedatum eintragen. Danach die
+   überarbeitete Version mit den Trefferzahlen an den Betreuer schicken.
+   Forschungsfragen und Versuchsdesign nicht ohne Rücksprache ändern.
 2. Suchläufe und Auswahl dokumentieren; Dubletten prüfen und Kandidaten sichten.
 3. Die neun Matrixzeilen am Volltext prüfen, `?` auflösen, Status fortschreiben;
    TabPFN-2.5-Bericht und Ke et al. ergänzen.
@@ -274,6 +290,8 @@ Der Lehrstuhl verlangt, die Nutzung von KI-Tools im Anhang anzugeben.
 | 25.11.2026 | GitHub Copilot in VS Code (PC) | Weitere IEEE-Exporte und Sichtungsangaben dokumentiert, Abstracts vorläufig eingeordnet, ergänzende Suchläufe vorgeschlagen und eine bearbeitbare Gesprächsunterlage mit PDF für den Betreuungstermin erstellt |
 | 25.11.2026 | GitHub Copilot in VS Code (PC) | Auf Nutzerwunsch die erste Suchrunde als vorläufig beendet dokumentiert, lokale RIS-Exporte anhand von DOI und Titeln auf Überschneidungen geprüft und die Gesprächsunterlage aktualisiert; keine Zotero-Einträge gelöscht oder zusammengeführt |
 | 30.11.2026 | GitHub Copilot in VS Code (Rechner nicht angegeben) | Suchbegriffe anhand von Titel und Abstract ausgewählter lokaler Ausgangsarbeiten mit Fundstellen abgeglichen und Entwürfe für die Rücksprache überarbeitet; keine Datenbanksuche durchgeführt |
+| 26.11.2026 | GitHub Copilot in VS Code (PC) | Gesprächsunterlage für den Betreuungstermin redaktionell in die Ich-Form überarbeitet; kein Kapiteltext erstellt. Die Änderung liegt nur in einem lokalen Git-Stash am PC |
+| 01.12.2026 | GitHub Copilot in VS Code (PC) | Rückmeldung des Betreuers zu den Suchstrings ausgewertet; überarbeitete Hauptsuche (Blöcke, Kombinationen, Zeitraum, graue Literatur, Datenbanken) als Vorschlag ins Suchprotokoll eingetragen und Antwortentwurf an den Betreuer formuliert. Entscheidungen durch den Nutzer; keine Datenbanksuche durchgeführt |
 
 Frühere Nutzung (Recherche, Exposé, Pilotcode) bitte nachtragen.
 

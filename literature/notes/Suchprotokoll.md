@@ -142,6 +142,125 @@ Suchen im Log einzutragen. Bei der Erprobung bekannte Ausgangsarbeiten und
 unerwünschte Treffer prüfen, Feldwahl und tatsächliche Eingabe dokumentieren
 und Begriffe bei Bedarf begründet anpassen.
 
+### 3.0a Überarbeitete Hauptsuche nach Rückmeldung des Betreuers
+
+Stand 01.12.2026 (PC). Vorschlag, dem Betreuer noch nicht zugesandt und von
+ihm nicht bestätigt. Keine der folgenden Suchen ist durchgeführt.
+
+**Rückmeldung des Betreuers (schriftlich, vom Nutzer am 01.12.2026
+mitgeteilt).** Zugesandt waren der TFM-String aus Abschnitt 3.0 mit zusätzlich
+`"outliers"` und `"corruption"` im zweiten Block, der GB-String aus Abschnitt
+3.0, der Hinweis auf eine mögliche OR-Verknüpfung beider Strings und die
+Datenbanken Google Scholar, arXiv, IEEE Xplore, ACM DL, Web of Science, EBSCO
+und AISeL. Die Rückmeldung:
+
+- Für die Literaturrecherche ist das zu wenig.
+- Die zweiten Blöcke unterscheiden sich; `"outliers"` und `"corruption"`
+  stehen nur im TFM-String.
+- MCAR fehlt.
+- Eine OR-Verknüpfung der beiden Strings bringt nichts. Eine AND-Verknüpfung
+  findet die Arbeiten, die der eigenen Arbeit am nächsten liegen.
+- DBLP aufnehmen; Google Scholar nur ergänzend nutzen, weil die Suche dort
+  nicht reproduzierbar ist.
+- Es fehlen der Suchzeitraum und der Umgang mit grauer Literatur, die für
+  Tabular Foundation Models sehr relevant sein kann.
+- Die Suchstrings anwenden und eine überarbeitete Version mit der Zahl der
+  Ergebnisse je Datenbank und dem Datum der Abfrage zusenden. Danach folgen
+  Vorwärts- und Rückwärtssuche.
+- Die alten Einzelsuchen als kurze Vorrecherche beschreiben.
+
+**Entscheidungen des Nutzers vom 01.12.2026 (PC):** AND-Kernsuche plus zwei
+Einzelstränge; getrennte Zeiträume für den GB- und den TFM-Strang; für die
+Begriffe zur Datenqualität zwei Varianten zur Auswahl.
+
+**Suchblöcke.** Block C ist in allen Suchen identisch.
+
+| Block | Begriffe |
+|---|---|
+| A Modellansatz TFM | `"TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted"` |
+| B Modellansatz GB | `"gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost"` |
+| C Fehlende Merkmalswerte | `"missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"` |
+
+Das kurze `"MAR"` kann auch in anderer Bedeutung vorkommen. Beim Anwenden
+prüfen, ob es unpassende Treffer erzeugt; eine Streichung im Log begründen.
+
+**Suchen.**
+
+| ID | Kombination | Zweck | Zeitraum |
+|---|---|---|---|
+| H1 | A AND B AND C | Kernsuche: Arbeiten, die beide Modellansätze und fehlende Merkmalswerte nennen | 2022 bis Abfragedatum |
+| H2 | A AND C | Strang Tabular Foundation Models | 2022 bis Abfragedatum |
+| H3 | B AND C | Strang Gradient Boosting | 2017 bis Abfragedatum |
+
+Bei gleichen Suchfeldern ist jeder Treffer von H1 auch in H2 und H3
+enthalten. H1 wird trotzdem getrennt ausgewiesen, weil es die Arbeiten mit
+der größten Nähe zur eigenen Arbeit zeigt. H2 und H3 bleiben, weil FF1 auch
+nach Befunden zu jeweils einem Modellansatz fragt. Für H3 ist eine hohe
+Trefferzahl zu erwarten (die IEEE-Ergänzungssuche E2 der Vorrecherche ergab
+laut Nutzer 2 525 Treffer). Ob H3 auf Titel, Abstract und Schlagwörter
+begrenzt oder anders eingegrenzt wird, ist nach den ersten Trefferzahlen mit
+dem Betreuer zu klären und zu begründen.
+
+**Begriffe zur Datenqualität (`"outliers"`, `"corruption"`), zwei Varianten:**
+
+- Variante 1: Die Begriffe entfallen. Sie bezeichnen keine fehlenden
+  Merkmalswerte; die Suche bleibt beim Gegenstand von FF1.
+- Variante 2: Die Begriffe wandern in eine getrennte Kontextsuche mit einem
+  eigenen Block D, der für beide Modellansätze gleich ist:
+  `"data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"`.
+  Kombinationen: K1 = A AND B AND D, K2 = A AND D, K3 = B AND D. Die Treffer
+  dienen nur der Einordnung und Abgrenzung und gehen nicht in die Synthese zu
+  FF1 ein. Für K3 ist eine hohe Zahl themenfremder Treffer zu erwarten.
+
+Welche Variante gilt, ist offen und hängt von der Antwort des Betreuers ab.
+
+**Zeitraum (Vorschlag, mit dem Betreuer zu bestätigen).** Die Jahre sind nur
+an den Einträgen in `writing/references.bib` geprüft, nicht am Volltext.
+
+- H1 und H2 ab 2022: Der erste TabPFN-Preprint trägt die arXiv-Nummer
+  2207.01848 (Eintrag `hollmann_tabpfn_2023`). Da H1 den Block A verlangt,
+  gilt die Grenze auch dort. Der PFN-Preprint (arXiv 2112.10510, Eintrag
+  `muller_transformers_2024`, dort als „Published at ICLR 2022“ vermerkt)
+  liegt mit Dezember 2021 vor dieser Grenze. Er ist Grundlage und kein Ziel
+  der FF1-Suche. Soll `"prior-data fitted"` vollständig abgedeckt sein, wäre
+  2021 die passende Untergrenze.
+- H3 ab 2017: Erscheinungsjahr von LightGBM (Eintrag `ke2017lightgbm`).
+  Ältere Arbeiten zu Gradient Boosting fallen dadurch aus der Datenbanksuche
+  und werden bei Bedarf als Grundlage gezielt ergänzt (Abschnitte 3.3 und 8a).
+- Obergrenze ist jeweils das Abfragedatum, das je Datenbank im Log steht.
+
+**Graue Literatur (Vorschlag).** arXiv-Preprints und technische Berichte
+werden gesucht und aufgenommen, wenn sie die Kriterien aus Abschnitt 5
+erfüllen. Sie werden als nicht begutachtet gekennzeichnet. Existiert eine
+begutachtete Fassung, wird diese verwendet. Berichte der Modellentwickler
+werden getrennt von unabhängigen Studien eingeordnet. Softwaredokumentation
+dient nur der Beschreibung eines Verarbeitungsprinzips, nicht als empirischer
+Befund. Abschlussarbeiten, Blogbeiträge und Foliensätze werden nicht
+aufgenommen.
+
+**Trefferübersicht (vom Nutzer auszufüllen).** Je Datenbank die tatsächliche
+Eingabe, die Suchfelder und den Zeitraumfilter im Such-Log (Abschnitt 7)
+festhalten. Nulltreffer ebenfalls eintragen.
+
+| Datenbank | Abfragedatum | Suchfelder | H1 | H2 | H3 |
+|---|---|---|---|---|---|
+| DBLP | | | | | |
+| arXiv | | | | | |
+| IEEE Xplore | | | | | |
+| ACM Digital Library | | | | | |
+| Web of Science | | | | | |
+| EBSCO | | | | | |
+| AISeL | | | | | |
+
+**Einordnung der bisherigen Suchläufe.** Die Einzelsuchen vom 25.11.2026 in
+Google Scholar, arXiv und IEEE Xplore (Abschnitte 3.1 bis 3.2 und Such-Log in
+Abschnitt 7) gelten als explorative Vorrecherche. Sie bleiben unverändert
+dokumentiert und sind kein Teil der Hauptsuche. Wird eine dort gefundene
+Arbeit in der Hauptsuche erneut gefunden, zählt der Fund der Hauptsuche.
+
+**Danach:** Rückwärts- und Vorwärtssuche zu den ausgewählten Arbeiten
+(Abschnitt 8).
+
 ### 3.1 Start in Google Scholar
 
 Jede Zeile ist eine eigene Suchanfrage. Die Beispiele mit Anführungszeichen
@@ -297,12 +416,32 @@ Fundstellen belegen.
 
 ## 4. Datenbanken
 
-Google Scholar, arXiv und IEEE Xplore werden genutzt; ACM Digital Library
-bleibt als mögliche Ergänzung offen. Scopus war trotz VPN nur als Preview
-zugänglich; das [DBIS der Uni Regensburg](https://dbis.ur.de/UBR/resources/3636)
-meldet derzeit keinen Zugriff. Die endgültige Auswahl mit dem Betreuer klären.
-Bei Google Scholar werden nur die ersten 50 Treffer je Suche gesichtet.
-Preprints werden nur aufgenommen, wenn keine publizierte Fassung existiert.
+Stand 01.12.2026 (PC), Vorschlag nach der Rückmeldung des Betreuers: Die
+Hauptsuche (Abschnitt 3.0a) läuft in DBLP, arXiv, IEEE Xplore, ACM Digital
+Library, Web of Science, EBSCO und AISeL. DBLP hat der Betreuer verlangt; die
+übrigen Datenbanken hat der Nutzer vorgeschlagen. Der Zugang zu Web of
+Science, EBSCO und AISeL ist hier nicht geprüft und vor der Suche über das
+DBIS zu klären.
+
+Google Scholar wird nur ergänzend genutzt, etwa für die Vorwärtssuche und um
+bekannte Arbeiten gegenzuprüfen, weil die Suche dort laut Betreuer nicht
+reproduzierbar ist. Trefferzahlen aus Google Scholar gehen nicht in die
+Übersicht der Hauptsuche ein.
+
+DBLP unterscheidet sich von den anderen Datenbanken. Die folgenden Angaben
+sind nicht an der DBLP-Hilfeseite geprüft (die Seite war am 01.12.2026
+automatisiert nicht abrufbar) und vor der Suche dort nachzulesen: DBLP
+durchsucht bibliografische Angaben wie Titel, Autoren und Publikationsort,
+keine Abstracts oder Volltexte, und hat eine eigene Suchsyntax. Die
+Suchstrings lassen sich deshalb voraussichtlich nicht unverändert eingeben
+und müssen in einfachere Anfragen zerlegt werden. Die tatsächlichen Eingaben
+im Such-Log festhalten.
+
+Scopus war trotz VPN nur als Preview zugänglich; das
+[DBIS der Uni Regensburg](https://dbis.ur.de/UBR/resources/3636) meldet
+derzeit keinen Zugriff. Der Umgang mit grauer Literatur steht in Abschnitt
+3.0a. In der Vorrecherche wurden bei Google Scholar nur die ersten 50 Treffer
+je Suche gesichtet.
 
 ## 5. Ein- und Ausschlusskriterien (Vorschlag)
 
