@@ -282,7 +282,7 @@ festhalten. Nulltreffer ebenfalls eintragen.
 
 | Datenbank | Abfragedatum | Suchfelder | H1 | H1 mit D | H2 | H2 mit D | H3 | H3 mit D |
 |---|---|---|---|---|---|---|---|---|
-| DBLP | 01.12.2026 | bibliografische Angaben | 0 | 0 | 0 | 4 | 19 | 30 |
+| DBLP | 01.12.2026 | bibliografische Angaben | 0 | 0 | 0 | ungeklärt (3 oder 4) | ungeklärt (17 bis 19) | ungeklärt |
 | arXiv | | | | | | | | |
 | IEEE Xplore | | | | | | | | |
 | ACM Digital Library | | | | | | | | |
@@ -918,12 +918,12 @@ Aus Phrasen werden Einzelwörter, die an beliebiger Stelle stehen können.
 | H1 | 0 | Nicht abgefragt, abgeleitet: Jeder Treffer von H1 muss auch Treffer von H2 sein, H2 hat 0 Treffer |
 | H1 mit D | 0 | Nicht abgefragt, abgeleitet: Der Nutzer hat die 4 Titel aus H2 mit D geprüft, keiner enthält einen Begriff aus Block B |
 | H2 | 0 | Summe der drei Teilsuchen |
-| H2 mit D | 4 | Summe der drei Teilsuchen, laut Nutzer keine Dubletten, alle nach 2024 |
-| H3 | 19 | 14 + 5, laut Nutzer keine Überschneidungen; Teil 1 laut Nutzer aus den Jahren 2018 bis 2026 |
-| H3 mit D | 30 | Rohsumme 23 + 14 = 37; nach Bereinigung in Zotero laut Nutzer 30, also 7 Einträge entfernt |
+| H2 mit D | 4 | Summe der drei Teilsuchen, laut Nutzer keine Dubletten, alle nach 2024; siehe Abgleich unten |
+| H3 | 19 | 14 + 5, laut Nutzer keine Überschneidungen; Teil 1 laut Nutzer aus den Jahren 2018 bis 2026; siehe Abgleich unten |
+| H3 mit D | ungeklärt | Rohsumme 23 + 14 = 37; die zwischenzeitlich notierte bereinigte Zahl 30 ist nicht belegt, siehe Abgleich unten |
 
-Von den 30 Treffern von H3 mit D entfallen 19 auf H3 ohne D; 11 kommen nur
-über Block D hinzu. Die 4 Treffer von H2 mit D kommen alle nur über Block D.
+Kommen Treffer nur über Block D hinzu, betreffen sie keine fehlenden
+Merkmalswerte; das gilt für alle Treffer von H2 mit D.
 
 Abweichungen von Abschnitt 3.0a und offene Angaben:
 
@@ -939,17 +939,46 @@ Abweichungen von Abschnitt 3.0a und offene Angaben:
   geprüft. Der Nutzer gibt „ausschließlich Titel“ an; in der Übersicht steht
   vorsichtiger „bibliografische Angaben“. Abstracts und Volltexte werden
   nicht durchsucht.
-- Zeitraum: Vorgesehen sind 2021 für H1 und H2 und 2016 für H3. Wie der
-  Zeitraum in DBLP gesetzt wurde (Jahresfilter oder Durchsicht der
-  Jahreszahlen), ist nicht angegeben.
-- Bereinigung von H3 mit D: Nicht angegeben ist, wie viele der 7 entfernten
-  Einträge Dubletten und wie viele Treffer vor 2016 waren.
+- Zeitraum: Vorgesehen sind 2021 für H1 und H2 und 2016 für H3. Laut Nutzer
+  wurde kein Jahresfilter gesetzt, sondern die Jahreszahlen durchgesehen; ein
+  Treffer lag vor 2016 und wurde entfernt. Zu welcher Teilsuche er gehörte,
+  ist nicht angegeben.
 - Dass DBLP keine geklammerten Ausdrücke verarbeitet, ist eine Angabe des
   Nutzers und nicht an der DBLP-Hilfe geprüft.
-- Gegenproben stehen aus: `TabPFN MCAR` als Probe mit der bekannten Arbeit von
-  Zaimoğlu, deren Titel beide Wörter enthält, und der Vergleich von
-  `prior-data fitted` mit `prior fitted`, weil die Behandlung des
-  Bindestrichs unbekannt ist.
+- Gegenproben des Nutzers: Die Arbeit von Zaimoğlu wurde in DBLP nicht
+  gefunden. `prior-data fitted` und `prior fitted` liefern dieselben Treffer.
+
+**Abgleich mit dem Zotero-Ordner `001_Rohdaten / DBLP` (01.12.2026, PC).**
+Der Nutzer meldet dort 29 Einträge nach dem Zusammenführen von Dubletten. Die
+Assistenz hat eine Kopie der Zotero-Datenbank nur lesend ausgewertet (36
+Datensätze, 29 verschiedene Titel; die Kopie enthielt die letzten Änderungen
+möglicherweise noch nicht). Der Ordner enthält die Treffer mehrerer Suchen
+gemischt. Nach Begriffen im Titel verteilen sich die 29 Titel so:
+
+| Gruppe nach Titel | Anzahl |
+|---|---|
+| Block A und Block D, ohne Block C (H2 mit D) | 3 |
+| Block B und Block C (H3) | 17 |
+| Block B und Block D, ohne Block C (nur H3 mit D) | 8 |
+| Kein Suchbegriff im Titel („STRATA: A Name-and-Geography Race Inference Model …“) | 1 |
+
+Das passt nicht zu den oben notierten Zahlen und ist ungeklärt:
+
+- H2 mit D: 4 Treffer gezählt, im Ordner 3 Titel. Welcher Treffer aus Teil 3
+  (`prior-data fitted …`) stammt, ist offen.
+- H3: 19 gezählt, im Ordner 17 Titel mit Begriffen aus B und C, dazu der
+  Eintrag ohne Suchbegriff im Titel. Zu Teil 2 (`gradient boosting|boosted`)
+  passen 4 Titel statt 5; der fehlende könnte der entfernte Treffer vor 2016
+  sein.
+- H3 mit D: Rohsumme 37 gezählt, im Ordner 25 Titel (17 + 8) oder 26 mit dem
+  Eintrag ohne Suchbegriff. Titel mit „gradient boosting“ und einem Begriff
+  aus Block D fehlen im Ordner ganz, obwohl Teil 2 mit D 14 Treffer hatte.
+  Die früher notierte Zahl 30 ist damit nicht belegt.
+- Der Eintrag ohne Suchbegriff im Titel wurde entweder über andere Felder
+  gefunden oder versehentlich importiert. Ein Eintrag trägt das Jahr 2027.
+
+Die Zählung in DBLP ist deshalb zu wiederholen: je Teilsuche die Trefferzahl
+notieren und die Treffer je Suche getrennt ablegen.
 
 ## 8. Rückwärts- und Vorwärtssuche
 
