@@ -195,8 +195,10 @@ prüfen, ob es unpassende Treffer erzeugt; eine Streichung im Log begründen.
 
 Bei gleichen Suchfeldern ist jeder Treffer von H1 auch in H2 und H3
 enthalten. H1 wird trotzdem getrennt ausgewiesen, weil es die Arbeiten mit
-der größten Nähe zur eigenen Arbeit zeigt. H2 und H3 bleiben, weil FF1 auch
-nach Befunden zu jeweils einem Modellansatz fragt. Für H3 ist eine hohe
+der größten Nähe zur eigenen Arbeit zeigt. H2 und H3 werden einzeln
+durchgeführt, um wichtige Arbeiten nicht zu verpassen: H1 findet nur
+Arbeiten, die beide Modellansätze nennen, FF1 fragt aber auch nach Befunden
+zu jeweils einem Modellansatz. Für H3 ist eine hohe
 Trefferzahl zu erwarten (die IEEE-Ergänzungssuche E2 der Vorrecherche ergab
 laut Nutzer 2 525 Treffer). Ob H3 auf Titel, Abstract und Schlagwörter
 begrenzt oder anders eingegrenzt wird, ist nach den ersten Trefferzahlen mit
@@ -445,9 +447,10 @@ Library, Web of Science, EBSCO und AISeL. DBLP hat der Betreuer verlangt; die
 Science, EBSCO und AISeL ist hier nicht geprüft und vor der Suche über das
 DBIS zu klären.
 
-Google Scholar wird nur ergänzend genutzt, etwa für die Vorwärtssuche und um
-bekannte Arbeiten gegenzuprüfen, weil die Suche dort laut Betreuer nicht
-reproduzierbar ist. Trefferzahlen aus Google Scholar gehen nicht in die
+Google Scholar wird nur ergänzend genutzt, weil die Suche dort laut Betreuer
+nicht reproduzierbar ist. Was „ergänzend“ genau umfasst (nur Vorwärtssuche
+oder auch eine zusätzliche Suche mit denselben Suchstrings), wird in der Mail
+gefragt und ist offen. Trefferzahlen aus Google Scholar gehen nicht in die
 Übersicht der Hauptsuche ein.
 
 DBLP unterscheidet sich von den anderen Datenbanken. Die folgenden Angaben
