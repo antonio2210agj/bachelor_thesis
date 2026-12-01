@@ -1,0 +1,167 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\setlist[itemize]{leftmargin=*,itemsep=0.15em,topsep=0.2em}
+\renewcommand{\arraystretch}{1.25}
+\emergencystretch=3em
+
+% Platzhalter: vor dem Versenden alle \offen{...} durch die echten Angaben
+% ersetzen. Im PDF erscheinen sie fett in eckigen Klammern.
+\newcommand{\offen}[1]{\textbf{[#1]}}
+
+\title{Überarbeitete Suchstrategie\\
+\large Literaturrecherche zur Bachelorarbeit}
+\author{Marco Garcia Jung}
+\date{\offen{Datum}}
+
+\begin{document}
+\maketitle
+
+Hallo Maximilian,
+
+danke für deine Rückmeldung. Ich habe die Suchstrategie überarbeitet und die
+Suchstrings angewendet. Unten stehen die Suchblöcke, die Suchen, der Zeitraum,
+der Umgang mit grauer Literatur, die Datenbanken und die Trefferzahlen.
+
+\section*{1. Suchblöcke}
+
+Der Block C zu fehlenden Merkmalswerten ist jetzt in allen Suchen identisch
+und enthält MCAR, MAR und MNAR.
+
+\textbf{A -- Tabular Foundation Models}
+\begin{verbatim}
+("TabPFN" OR "tabular foundation model" OR "tabular foundation models"
+ OR "prior-data fitted")
+\end{verbatim}
+
+\textbf{B -- Gradient Boosting}
+\begin{verbatim}
+("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees"
+ OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")
+\end{verbatim}
+
+\textbf{C -- Fehlende Merkmalswerte}
+\begin{verbatim}
+("missing values" OR "missing data" OR "missingness" OR "incomplete data"
+ OR "imputation" OR "MCAR" OR "MAR" OR "MNAR"
+ OR "missing completely at random" OR "missing at random"
+ OR "missing not at random")
+\end{verbatim}
+
+\section*{2. Suchen}
+
+\begin{tabular}{@{}lll@{}}
+\hline
+Suche & Kombination & Zweck \\
+\hline
+H1 & A AND B AND C & Kernsuche: Arbeiten zu beiden Modellansätzen \\
+H2 & A AND C & Strang Tabular Foundation Models \\
+H3 & B AND C & Strang Gradient Boosting \\
+\hline
+\end{tabular}
+
+Die beiden Modellblöcke verknüpfe ich in H1 mit AND statt mit OR. So finde
+ich die Arbeiten, die meiner Arbeit am nächsten liegen. H2 und H3 führe ich
+zusätzlich durch, weil meine erste Forschungsfrage auch nach Befunden zu
+jeweils einem Modellansatz fragt.
+
+% --- Variante 1: Begriffe gestrichen (aktiv) ---
+\textbf{Zu \glqq outliers\grqq{} und \glqq corruption\grqq:} Die beiden
+Begriffe habe ich gestrichen. Sie standen nur im TFM-String, weil wir im
+Gespräch über weitere Datenqualitätsmerkmale bei TabPFN gesprochen hatten.
+Sie bezeichnen aber keine fehlenden Merkmalswerte, deshalb bleibt die Suche
+beim Gegenstand meiner Arbeit.
+
+% --- Variante 2: getrennte Kontextsuche ---
+% Zum Verwenden den Absatz von Variante 1 löschen und hier die
+% Kommentarzeichen am Zeilenanfang entfernen.
+%
+% \textbf{Zu \glqq outliers\grqq{} und \glqq corruption\grqq:} Die beiden
+% Begriffe habe ich aus der Hauptsuche genommen, weil sie keine fehlenden
+% Merkmalswerte bezeichnen. Sie standen nur im TFM-String, weil wir im
+% Gespräch über weitere Datenqualitätsmerkmale bei TabPFN gesprochen hatten.
+% Stattdessen plane ich eine getrennte Kontextsuche mit einem eigenen Block D,
+% der für beide Modellansätze gleich ist:
+%
+% \begin{verbatim}
+% D: ("data quality" OR "noisy data" OR "noise" OR "outliers"
+%     OR "corruption")
+% K1 = A AND B AND D,  K2 = A AND D,  K3 = B AND D
+% \end{verbatim}
+%
+% Diese Treffer dienen nur der Einordnung und Abgrenzung und gehen nicht in
+% die Synthese ein. Ist das so sinnvoll, oder soll ich die Begriffe ganz
+% weglassen?
+
+\section*{3. Zeitraum}
+
+\begin{itemize}
+  \item H1 und H2: 2022 bis zum Abfragedatum. Der erste TabPFN-Preprint ist
+  2022 auf arXiv erschienen.
+  \item H3: 2017 bis zum Abfragedatum. 2017 ist das Erscheinungsjahr von
+  LightGBM, meinem Vertreter für Gradient Boosting.
+\end{itemize}
+
+Ältere Grundlagenarbeiten ergänze ich gezielt und dokumentiere sie getrennt
+von der Datenbanksuche.
+
+\section*{4. Graue Literatur}
+
+\begin{itemize}
+  \item arXiv-Preprints und technische Berichte nehme ich auf, wenn sie meine
+  Einschlusskriterien erfüllen. Ich kennzeichne sie als nicht begutachtet.
+  \item Gibt es eine begutachtete Fassung, verwende ich diese.
+  \item Berichte der Modellentwickler ordne ich getrennt von unabhängigen
+  Studien ein.
+  \item Abschlussarbeiten, Blogbeiträge und Foliensätze nehme ich nicht auf.
+\end{itemize}
+
+\section*{5. Datenbanken und Treffer}
+
+Hauptsuche: DBLP, arXiv, IEEE Xplore, ACM Digital Library, Web of Science,
+EBSCO und AISeL. Google Scholar nutze ich nur noch ergänzend, zum Beispiel
+für die Vorwärtssuche.
+
+\begin{tabular}{@{}llllll@{}}
+\hline
+Datenbank & Abfragedatum & Suchfelder & H1 & H2 & H3 \\
+\hline
+DBLP & \offen{Datum} & \offen{Felder} & \offen{n} & \offen{n} & \offen{n} \\
+arXiv & \offen{Datum} & \offen{Felder} & \offen{n} & \offen{n} & \offen{n} \\
+IEEE Xplore & \offen{Datum} & \offen{Felder} & \offen{n} & \offen{n} & \offen{n} \\
+ACM Digital Library & \offen{Datum} & \offen{Felder} & \offen{n} & \offen{n} & \offen{n} \\
+Web of Science & \offen{Datum} & \offen{Felder} & \offen{n} & \offen{n} & \offen{n} \\
+EBSCO & \offen{Datum} & \offen{Felder} & \offen{n} & \offen{n} & \offen{n} \\
+AISeL & \offen{Datum} & \offen{Felder} & \offen{n} & \offen{n} & \offen{n} \\
+\hline
+\end{tabular}
+
+\offen{Abweichungen je Datenbank ergänzen, zum Beispiel die angepasste
+Eingabe in DBLP, eine Begrenzung von H3 auf Titel, Abstract und Schlagwörter
+oder eine Datenbank ohne Zugang.}
+
+\section*{6. Bisherige Einzelsuchen und nächste Schritte}
+
+Die bisherigen Einzelsuchen in Google Scholar, arXiv und IEEE Xplore
+beschreibe ich in der Arbeit als kurze explorative Vorrecherche. Sie sind kein
+Teil der Hauptsuche.
+
+Als Nächstes entferne ich Dubletten, sichte Titel und Abstracts anhand meiner
+Ein- und Ausschlusskriterien und prüfe die Volltexte. Zu den ausgewählten
+Arbeiten führe ich danach eine Vorwärts- und Rückwärtssuche durch.
+
+Passt die Suchstrategie so für dich?
+
+Viele Grüße\\
+Marco
+
+\end{document}
