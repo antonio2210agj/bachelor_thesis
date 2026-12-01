@@ -89,7 +89,9 @@ Mit dem Betreuer zu klären:
   DBLP ist am 01.12.2026 gezählt und an Bildschirmfotos der Ergebnisseiten
   geprüft (Suchprotokoll Abschnitt 7.3: H1 0, H2 0, H3 18; mit Block D 0, 4
   und 35); die übrigen Datenbanken stehen aus, gesichtet ist noch nichts. Der
-  Zotero-Ordner zu DBLP ist unvollständig und vor dem Sichten neu anzulegen.
+  Zotero-Ordner zu DBLP bleibt laut Nutzer als Rohdatenablage unverändert; es
+  fehlen dort acht Treffer, die nur über Block D kommen (Liste im
+  Suchprotokoll, Abschnitt 7.3).
   Die Einzelsuchen vom 25.11. gelten als explorative Vorrecherche.
 - Stand 30.11.2026: Die erste Suchrunde in Google Scholar, arXiv und IEEE
   Xplore ist dokumentiert; nach dem Betreuungsgespräch soll ein gebündelter

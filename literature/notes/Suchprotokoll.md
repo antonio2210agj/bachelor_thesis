@@ -983,7 +983,36 @@ in Zotero einen anderen Titel als in DBLP („STRATA: A Name-and-Geography Race
 Inference Model …“ gegenüber „LSTM+Geo with xgBoost Filtering …“, CoRR
 abs/2504.21259; die Zuordnung ist vermutet, nicht geprüft). Frühere
 Zwischenstände dieses Abschnitts mit den Zahlen 19, 30 und 37 sind damit
-überholt. Vor dem Sichten die Treffer je Suche getrennt ablegen.
+überholt.
+
+Entscheidung des Nutzers vom 01.12.2026: Der Ordner bleibt als Rohdatenablage
+unverändert, die Suche wird nicht wiederholt. Abgleich der Titel aus den
+Bildschirmfotos mit dem Ordner (Stand der ausgewerteten Kopie): Alle 18
+Treffer von H3 ohne Block D und die Treffer von H2 mit D liegen im Ordner,
+teils unter anderem Titel. Es fehlen acht Treffer, die nur über Block D
+kommen (Teilsuche `gradient boosting|boosted` mit D):
+
+- Prediction of airfoil self-noise using polynomial regression, multivariate
+  adaptive regression splines, gradient boosting technique and deep learning
+  technique (2025)
+- Training Gradient Boosted Decision Trees on Tabular Data Containing Label
+  Noise for Classification Tasks (CoRR abs/2409.08647, 2024)
+- Deep learning and gradient boosting for urban environmental noise
+  monitoring in smart cities (2023)
+- On a Robust Gradient Boosting Scheme Based on Aggregation Functions
+  Insensitive to Outliers (2022)
+- Birdcall Identification Using CNN and Gradient Boosting Decision Trees with
+  Weak and Noisy Supervision (2021)
+- Improving Supervised Outlier Detection by Unsupervised Representation
+  Learning and Generative Adversarial Networks: An Extension of Extreme
+  Gradient Boosting Outlier Detection by GANs (2021)
+- A Unified Framework for Knowledge Intensive Gradient Boosting: Leveraging
+  Human Experts for Noisy Sparse Domains (2020)
+- A Novel Reject Inference Model Using Outlier Detection and Gradient
+  Boosting Technique in Peer-to-Peer Lending (2019)
+
+Von den beiden Robust-GBDT-Einträgen liegt im Ordner nur einer. Die fehlenden
+Treffer werden nur gebraucht, wenn Block D in der Suche bleibt.
 
 ## 8. Rückwärts- und Vorwärtssuche
 
