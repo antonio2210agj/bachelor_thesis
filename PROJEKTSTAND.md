@@ -86,7 +86,9 @@ Mit dem Betreuer zu klären:
   nicht ausreichend. Die überarbeitete Hauptsuche (drei Blöcke, Suchen H1 bis
   H3, Zeitraum, graue Literatur, Datenbanken) steht als Vorschlag im
   [Suchprotokoll](literature/notes/Suchprotokoll.md), Abschnitte 3.0a und 4.
-  Noch keine dieser Suchen ist durchgeführt; die Trefferübersicht ist leer.
+  Gezählt ist bisher nur DBLP (01.12.2026, Suchprotokoll Abschnitt 7.3: H1 0,
+  H2 0, H3 19; mit Block D 0, 4 und 30); die übrigen Datenbanken stehen aus,
+  gesichtet ist noch nichts.
   Die Einzelsuchen vom 25.11. gelten als explorative Vorrecherche.
 - Stand 30.11.2026: Die erste Suchrunde in Google Scholar, arXiv und IEEE
   Xplore ist dokumentiert; nach dem Betreuungsgespräch soll ein gebündelter
@@ -291,7 +293,7 @@ Der Lehrstuhl verlangt, die Nutzung von KI-Tools im Anhang anzugeben.
 | 25.11.2026 | GitHub Copilot in VS Code (PC) | Auf Nutzerwunsch die erste Suchrunde als vorläufig beendet dokumentiert, lokale RIS-Exporte anhand von DOI und Titeln auf Überschneidungen geprüft und die Gesprächsunterlage aktualisiert; keine Zotero-Einträge gelöscht oder zusammengeführt |
 | 30.11.2026 | GitHub Copilot in VS Code (Rechner nicht angegeben) | Suchbegriffe anhand von Titel und Abstract ausgewählter lokaler Ausgangsarbeiten mit Fundstellen abgeglichen und Entwürfe für die Rücksprache überarbeitet; keine Datenbanksuche durchgeführt |
 | 26.11.2026 | GitHub Copilot in VS Code (PC) | Gesprächsunterlage für den Betreuungstermin redaktionell in die Ich-Form überarbeitet; kein Kapiteltext erstellt. Die Änderung liegt nur in einem lokalen Git-Stash am PC |
-| 01.12.2026 | GitHub Copilot in VS Code (PC) | Rückmeldung des Betreuers zu den Suchstrings ausgewertet; überarbeitete Hauptsuche (Blöcke, Kombinationen, Zeitraum, graue Literatur, Datenbanken) als Vorschlag ins Suchprotokoll eingetragen und Antwortentwurf an den Betreuer formuliert, auch als `writing/Suchstrings.tex` mit Platzhaltern für Trefferzahlen und Abfragedaten. Früheste arXiv-Einträge zu den Begriffen aus Block A und das Einreichungsdatum von XGBoost über die arXiv-API geprüft. Entscheidungen durch den Nutzer; keine Datenbanksuche durchgeführt |
+| 01.12.2026 | GitHub Copilot in VS Code (PC) | Rückmeldung des Betreuers zu den Suchstrings ausgewertet; überarbeitete Hauptsuche (Blöcke, Kombinationen, Zeitraum, graue Literatur, Datenbanken) als Vorschlag ins Suchprotokoll eingetragen und Antwortentwurf an den Betreuer formuliert, auch als `writing/Suchstrings.tex` mit Platzhaltern für Trefferzahlen und Abfragedaten. Früheste arXiv-Einträge zu den Begriffen aus Block A und das Einreichungsdatum von XGBoost über die arXiv-API geprüft; Regeln zu grauer Literatur an den Lehrstuhlfolien geprüft; DBLP-Syntax erläutert und die vom Nutzer durchgeführte DBLP-Trefferzählung dokumentiert. Entscheidungen, Suche und Zählung durch den Nutzer |
 
 Frühere Nutzung (Recherche, Exposé, Pilotcode) bitte nachtragen.
 

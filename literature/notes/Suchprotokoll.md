@@ -282,7 +282,7 @@ festhalten. Nulltreffer ebenfalls eintragen.
 
 | Datenbank | Abfragedatum | Suchfelder | H1 | H1 mit D | H2 | H2 mit D | H3 | H3 mit D |
 |---|---|---|---|---|---|---|---|---|
-| DBLP | | | | | | | | |
+| DBLP | 01.12.2026 | bibliografische Angaben | 0 | 0 | 0 | 4 | 19 | 30 |
 | arXiv | | | | | | | | |
 | IEEE Xplore | | | | | | | | |
 | ACM Digital Library | | | | | | | | |
@@ -888,6 +888,68 @@ der Betreuer mitentscheiden. Die bestehenden Suchläufe und ihre Grenzen
 bleiben dokumentiert; Titel-/Abstractauswahl, Volltextprüfung sowie Rückwärts-
 und Vorwärtssuche sind weiterhin offen. Der Zwischenstand ist kein
 Vollständigkeitsnachweis.
+
+### 7.3 Hauptsuche: Trefferzählung in DBLP
+
+Stand 01.12.2026 (PC). Suche und Zählung durch den Nutzer in `dblp.org` am
+01.12.2026; Eingaben und Zahlen nach seiner Angabe. Es wurde nur gezählt,
+nicht nach den Kriterien aus Abschnitt 5 gesichtet.
+
+DBLP erlaubt keine Phrasensuche. Die Suchen aus Abschnitt 3.0a wurden deshalb
+in angenäherte Teilsuchen zerlegt (Leerzeichen = AND, `|` = OR, Präfixsuche,
+`$` = exaktes Wort). Sie sind den Originalstrings nicht logisch gleichwertig:
+Aus Phrasen werden Einzelwörter, die an beliebiger Stelle stehen können.
+
+| Suche | Eingabe | Treffer |
+|---|---|---|
+| H2, Teil 1 | `TabPFN missing\|incomplete\|imputation\|MCAR$\|MAR$\|MNAR$` | 0 |
+| H2, Teil 2 | `tabular foundation missing\|incomplete\|imputation\|MCAR$\|MAR$\|MNAR$` | 0 |
+| H2, Teil 3 | `prior-data fitted missing\|incomplete\|imputation\|MCAR$\|MAR$\|MNAR$` | 0 |
+| H2 mit D, Teil 1 | wie H2 Teil 1, ergänzt um `\|noisy\|noise\|outlier\|corruption` | 1 |
+| H2 mit D, Teil 2 | wie H2 Teil 2, ergänzt um `\|noisy\|noise\|outlier\|corruption` | 2 |
+| H2 mit D, Teil 3 | wie H2 Teil 3, ergänzt um `\|noisy\|noise\|outlier\|corruption` | 1 |
+| H3, Teil 1 | `GBDT\|LightGBM\|XGBoost\|CatBoost missing\|incomplete\|imputation\|MCAR$\|MAR$\|MNAR$` | 14 |
+| H3, Teil 2 | `gradient boosting\|boosted missing\|incomplete\|imputation\|MCAR$\|MAR$\|MNAR$` | 5 |
+| H3 mit D, Teil 1 | wie H3 Teil 1, ergänzt um `\|noisy\|noise\|outlier\|corruption` | 23 |
+| H3 mit D, Teil 2 | wie H3 Teil 2, ergänzt um `\|noisy\|noise\|outlier\|corruption` | 14 |
+
+| Suche | Ergebnis | Herleitung |
+|---|---|---|
+| H1 | 0 | Nicht abgefragt, abgeleitet: Jeder Treffer von H1 muss auch Treffer von H2 sein, H2 hat 0 Treffer |
+| H1 mit D | 0 | Nicht abgefragt, abgeleitet: Der Nutzer hat die 4 Titel aus H2 mit D geprüft, keiner enthält einen Begriff aus Block B |
+| H2 | 0 | Summe der drei Teilsuchen |
+| H2 mit D | 4 | Summe der drei Teilsuchen, laut Nutzer keine Dubletten, alle nach 2024 |
+| H3 | 19 | 14 + 5, laut Nutzer keine Überschneidungen; Teil 1 laut Nutzer aus den Jahren 2018 bis 2026 |
+| H3 mit D | 30 | Rohsumme 23 + 14 = 37; nach Bereinigung in Zotero laut Nutzer 30, also 7 Einträge entfernt |
+
+Von den 30 Treffern von H3 mit D entfallen 19 auf H3 ohne D; 11 kommen nur
+über Block D hinzu. Die 4 Treffer von H2 mit D kommen alle nur über Block D.
+
+Abweichungen von Abschnitt 3.0a und offene Angaben:
+
+- Block C: `imputation` statt eines Wortanfangs wie `imput`; Formen wie
+  „imputed“ oder „imputing“ werden nicht gefunden. `missing` deckt als
+  Präfix auch „missingness“ ab. Die ausgeschriebenen Fehlmechanismen wurden
+  nicht eigens abgefragt.
+- Block D: `"data quality"` wurde nicht abgefragt; `corruption` findet
+  „corrupted“ nicht.
+- Block B: „gradient boosted trees“ ist über `gradient boosting|boosted`
+  angenähert.
+- Suchfelder: Welche Felder DBLP durchsucht, ist nicht an der DBLP-Hilfe
+  geprüft. Der Nutzer gibt „ausschließlich Titel“ an; in der Übersicht steht
+  vorsichtiger „bibliografische Angaben“. Abstracts und Volltexte werden
+  nicht durchsucht.
+- Zeitraum: Vorgesehen sind 2021 für H1 und H2 und 2016 für H3. Wie der
+  Zeitraum in DBLP gesetzt wurde (Jahresfilter oder Durchsicht der
+  Jahreszahlen), ist nicht angegeben.
+- Bereinigung von H3 mit D: Nicht angegeben ist, wie viele der 7 entfernten
+  Einträge Dubletten und wie viele Treffer vor 2016 waren.
+- Dass DBLP keine geklammerten Ausdrücke verarbeitet, ist eine Angabe des
+  Nutzers und nicht an der DBLP-Hilfe geprüft.
+- Gegenproben stehen aus: `TabPFN MCAR` als Probe mit der bekannten Arbeit von
+  Zaimoğlu, deren Titel beide Wörter enthält, und der Vergleich von
+  `prior-data fitted` mit `prior fitted`, weil die Behandlung des
+  Bindestrichs unbekannt ist.
 
 ## 8. Rückwärts- und Vorwärtssuche
 

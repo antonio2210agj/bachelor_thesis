@@ -132,7 +132,7 @@ Treffer je Suche; in Klammern die Zahl mit Block D:
 \hline
 Datenbank & Abfragedatum & Suchfelder & H1 & H2 & H3 \\
 \hline
-DBLP & \offen{Datum} & \offen{Felder} & \offen{n} (\offen{n}) & \offen{n} (\offen{n}) & \offen{n} (\offen{n}) \\
+DBLP & 01.12.2026 & bibliogr. Angaben & 0 (0) & 0 (4) & 19 (30) \\
 arXiv & \offen{Datum} & \offen{Felder} & \offen{n} (\offen{n}) & \offen{n} (\offen{n}) & \offen{n} (\offen{n}) \\
 IEEE Xplore & \offen{Datum} & \offen{Felder} & \offen{n} (\offen{n}) & \offen{n} (\offen{n}) & \offen{n} (\offen{n}) \\
 ACM Digital Library & \offen{Datum} & \offen{Felder} & \offen{n} (\offen{n}) & \offen{n} (\offen{n}) & \offen{n} (\offen{n}) \\
@@ -142,9 +142,17 @@ AISeL & \offen{Datum} & \offen{Felder} & \offen{n} (\offen{n}) & \offen{n} (\off
 \hline
 \end{tabular}
 
-\offen{Abweichungen je Datenbank ergänzen, zum Beispiel die angepasste
-Eingabe in DBLP, eine Begrenzung von H3 auf Titel, Abstract und Schlagwörter
-oder eine Datenbank ohne Zugang.}
+\textbf{Abweichungen in DBLP:} DBLP durchsucht nur bibliografische Angaben,
+keine Abstracts, und erlaubt keine Phrasensuche. Ich habe die Suchen deshalb
+in angenäherte Teilsuchen zerlegt (Leerzeichen als AND, senkrechter Strich
+als OR) und die Treffer danach um Dubletten bereinigt. H1 habe ich nicht
+eigens abgefragt, sondern aus den Treffern von H2 abgeleitet.
+\glqq data quality\grqq{} aus Block D habe ich in DBLP nicht abgefragt. Die
+vier Treffer von H2 mit Block D kommen alle nur über Block D.
+
+\offen{Abweichungen der übrigen Datenbanken ergänzen, zum Beispiel eine
+Begrenzung von H3 auf Titel, Abstract und Schlagwörter oder eine Datenbank
+ohne Zugang.}
 
 
 \end{document}
