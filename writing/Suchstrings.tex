@@ -21,21 +21,15 @@
 \title{Überarbeitete Suchstrategie\\
 \large Literaturrecherche zur Bachelorarbeit}
 \author{Marco Garcia Jung}
-\date{\offen{Datum}}
+\date{\offen{01.12.2026}}
 
 \begin{document}
 \maketitle
 
-Hallo Maximilian,
-
-danke für deine Rückmeldung. Ich habe die Suchstrategie überarbeitet und die
-Suchstrings angewendet. Unten stehen die Suchblöcke, die Suchen, der Zeitraum,
-der Umgang mit grauer Literatur, die Datenbanken und die Trefferzahlen.
-
 \section*{1. Suchblöcke}
 
-Der Block C zu fehlenden Merkmalswerten ist jetzt in allen Suchen identisch
-und enthält MCAR, MAR und MNAR.
+Der Block C zu fehlenden Merkmalswerten ist jetzt in allen Hauptsuchen
+identisch und enthält MCAR, MAR und MNAR.
 
 \textbf{A -- Tabular Foundation Models}
 \begin{verbatim}
@@ -74,41 +68,39 @@ ich die Arbeiten, die meiner Arbeit am nächsten liegen. H2 und H3 führe ich
 zusätzlich durch, weil meine erste Forschungsfrage auch nach Befunden zu
 jeweils einem Modellansatz fragt.
 
-% --- Variante 1: Begriffe gestrichen (aktiv) ---
-\textbf{Zu \glqq outliers\grqq{} und \glqq corruption\grqq:} Die beiden
-Begriffe habe ich gestrichen. Sie standen nur im TFM-String, weil wir im
-Gespräch über weitere Datenqualitätsmerkmale bei TabPFN gesprochen hatten.
-Sie bezeichnen aber keine fehlenden Merkmalswerte, deshalb bleibt die Suche
-beim Gegenstand meiner Arbeit.
+\textbf{Zu \glqq outliers\grqq, \glqq noisy data\grqq{} und
+\glqq corruption\grqq:} Diese Begriffe hattest du im Gespräch genannt. Sie
+bezeichnen keine fehlenden Merkmalswerte, deshalb stehen sie nicht mehr in
+Block C. Ich habe sie in einen eigenen Block D ausgelagert, der für beide
+Modellansätze gleich ist, und suche damit getrennt:
 
-% --- Variante 2: getrennte Kontextsuche ---
-% Zum Verwenden den Absatz von Variante 1 löschen und hier die
-% Kommentarzeichen am Zeilenanfang entfernen.
-%
-% \textbf{Zu \glqq outliers\grqq{} und \glqq corruption\grqq:} Die beiden
-% Begriffe habe ich aus der Hauptsuche genommen, weil sie keine fehlenden
-% Merkmalswerte bezeichnen. Sie standen nur im TFM-String, weil wir im
-% Gespräch über weitere Datenqualitätsmerkmale bei TabPFN gesprochen hatten.
-% Stattdessen plane ich eine getrennte Kontextsuche mit einem eigenen Block D,
-% der für beide Modellansätze gleich ist:
-%
-% \begin{verbatim}
-% D: ("data quality" OR "noisy data" OR "noise" OR "outliers"
-%     OR "corruption")
-% K1 = A AND B AND D,  K2 = A AND D,  K3 = B AND D
-% \end{verbatim}
-%
-% Diese Treffer dienen nur der Einordnung und Abgrenzung und gehen nicht in
-% die Synthese ein. Ist das so sinnvoll, oder soll ich die Begriffe ganz
-% weglassen?
+\textbf{D -- Weitere Datenqualität}
+\begin{verbatim}
+("data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption")
+\end{verbatim}
+
+\begin{tabular}{@{}lll@{}}
+\hline
+Suche & Kombination & Zweck \\
+\hline
+K1 & A AND B AND D & Kontext: beide Modellansätze \\
+K2 & A AND D & Kontext: Tabular Foundation Models \\
+K3 & B AND D & Kontext: Gradient Boosting \\
+\hline
+\end{tabular}
+
+Die Treffer aus K1 bis K3 nutze ich nur zur Einordnung und Abgrenzung. In die
+Auswertung zu meiner ersten Forschungsfrage gehen sie nicht ein. Ist das so
+sinnvoll, oder soll ich die Begriffe anders einbinden?
 
 \section*{3. Zeitraum}
 
 \begin{itemize}
-  \item H1 und H2: 2022 bis zum Abfragedatum. Der erste TabPFN-Preprint ist
-  2022 auf arXiv erschienen.
-  \item H3: 2017 bis zum Abfragedatum. 2017 ist das Erscheinungsjahr von
-  LightGBM, meinem Vertreter für Gradient Boosting.
+  \item H1, H2, K1 und K2: 2021 bis zum Abfragedatum. Der Begriff
+  \glqq prior-data fitted\grqq{} geht auf den PFN-Preprint vom Dezember 2021
+  zurück; der erste TabPFN-Preprint folgte 2022.
+  \item H3 und K3: 2016 bis zum Abfragedatum. 2016 ist XGBoost erschienen,
+  die früheste der in Block B genannten Bibliotheken.
 \end{itemize}
 
 Ältere Grundlagenarbeiten ergänze ich gezielt und dokumentiere sie getrennt
@@ -145,23 +137,25 @@ AISeL & \offen{Datum} & \offen{Felder} & \offen{n} & \offen{n} & \offen{n} \\
 \hline
 \end{tabular}
 
+Kontextsuche mit Block D, am selben Tag und mit denselben Suchfeldern:
+
+\begin{tabular}{@{}llll@{}}
+\hline
+Datenbank & K1 & K2 & K3 \\
+\hline
+DBLP & \offen{n} & \offen{n} & \offen{n} \\
+arXiv & \offen{n} & \offen{n} & \offen{n} \\
+IEEE Xplore & \offen{n} & \offen{n} & \offen{n} \\
+ACM Digital Library & \offen{n} & \offen{n} & \offen{n} \\
+Web of Science & \offen{n} & \offen{n} & \offen{n} \\
+EBSCO & \offen{n} & \offen{n} & \offen{n} \\
+AISeL & \offen{n} & \offen{n} & \offen{n} \\
+\hline
+\end{tabular}
+
 \offen{Abweichungen je Datenbank ergänzen, zum Beispiel die angepasste
 Eingabe in DBLP, eine Begrenzung von H3 auf Titel, Abstract und Schlagwörter
 oder eine Datenbank ohne Zugang.}
 
-\section*{6. Bisherige Einzelsuchen und nächste Schritte}
-
-Die bisherigen Einzelsuchen in Google Scholar, arXiv und IEEE Xplore
-beschreibe ich in der Arbeit als kurze explorative Vorrecherche. Sie sind kein
-Teil der Hauptsuche.
-
-Als Nächstes entferne ich Dubletten, sichte Titel und Abstracts anhand meiner
-Ein- und Ausschlusskriterien und prüfe die Volltexte. Zu den ausgewählten
-Arbeiten führe ich danach eine Vorwärts- und Rückwärtssuche durch.
-
-Passt die Suchstrategie so für dich?
-
-Viele Grüße\\
-Marco
 
 \end{document}

@@ -34,7 +34,7 @@ Inhalt des Repositorys erstellt; danach um den Stand aus dem PC-Chat ergänzt.
 | 23.11.2026 | Neue Literaturrecherche von Grund auf dokumentieren; vorhandene Literatur bleibt Bestand und wird nach denselben Kriterien geprüft oder mit getrennt dokumentiertem Fundweg ergänzt. Suchprotokoll am 25.11. entsprechend angepasst | Nutzer, PC |
 | 27.11.2026 | Rückmeldung aus dem Betreuungsgespräch laut Nutzer: mehr Datenbanken nutzen, Suchbegriffe stärker mit AND/OR bündeln und möglicherweise weitere Datenqualitätsmerkmale bei TabPFN berücksichtigen; Suchstring am Montag, 30.11., zusenden. Konkrete zusätzliche Datenbanken sind noch nicht genannt. Nutzer nennt „noisy data“ und „data quality“ als Anhaltspunkte und möchte voraussichtlich den Arbeitsfokus auf fehlende Werte beibehalten; breitere Recherche zur Einordnung und Abgrenzung. Forschungsfragen und Versuchsdesign unverändert | Nutzer, Rechner nicht angegeben |
 | 01.12.2026 | Schriftliche Rückmeldung des Betreuers zu den Suchstrings (vom Nutzer mitgeteilt): Umfang zu gering; Block für fehlende Werte in beiden Strings gleich; MCAR aufnehmen; Modellblöcke mit AND statt OR verknüpfen; DBLP aufnehmen, Google Scholar nur ergänzend; Suchzeitraum und Umgang mit grauer Literatur angeben; Strings anwenden und Trefferzahl je Datenbank mit Abfragedatum zusenden; danach Vorwärts- und Rückwärtssuche; alte Einzelsuchen als kurze Vorrecherche beschreiben | Betreuer über Nutzer, PC |
-| 01.12.2026 | Hauptsuche: AND-Kernsuche (TFM AND GB AND fehlende Werte) plus je ein Einzelstrang für TFM und GB; Zeitraum TFM-Strang und Kernsuche ab 2022, GB-Strang ab 2017, jeweils bis Abfragedatum. Vorschlag, vom Betreuer noch nicht bestätigt. Einzelheiten im Suchprotokoll, Abschnitt 3.0a | Nutzer, PC |
+| 01.12.2026 | Hauptsuche: AND-Kernsuche (TFM AND GB AND fehlende Werte) plus je ein Einzelstrang für TFM und GB; Zeitraum TFM-Strang und Kernsuche ab 2021 (PFN-Preprint Dezember 2021), GB-Strang ab 2016 (XGBoost als früheste Bibliothek in Block B), jeweils bis Abfragedatum. Begriffe zur weiteren Datenqualität (outliers, noisy data, corruption) nicht in Block C, sondern als eigener Block D in einer getrennten Kontextsuche K1 bis K3. Vorschlag, vom Betreuer noch nicht bestätigt. Einzelheiten im Suchprotokoll, Abschnitt 3.0a | Nutzer, PC |
 | 20.11.2026 | Zitierstil IEEE nach den Lehrstuhlfolien; `main.tex` von `style=lncs` auf `style=ieee` umgestellt (Abweichung von der Lehrstuhlvorlage, vom Nutzer entschieden) | Nutzer, Laptop |
 | 20.11.2026 | Rechenläufe des Hauptversuchs nur am PC; Laptop für Recherche, Schreiben und kurze Tests | Nutzer, Laptop |
 | 20.11.2026 | Literaturanalyse: zuerst alle relevanten Arbeiten breit sammeln und jede Suche protokollieren, dann anhand der Ein- und Ausschlusskriterien reduzieren; die Konzeptmatrix bleibt, weil das Exposé sie zusagt | Nutzer, Laptop |
@@ -74,8 +74,8 @@ Mit dem Betreuer zu klären:
   Bestätigung dieser Liste steht aus. Scopus ist derzeit nicht zugänglich.
   Das Exposé nennt nur Google Scholar, arXiv und Zitationssuche; nach der
   Bestätigung beide Dokumente angleichen.
-- Suchzeitraum (TFM ab 2022, GB ab 2017), Umgang mit grauer Literatur und die
-  Rolle der Begriffe zur Datenqualität (streichen oder getrennte Kontextsuche):
+- Suchzeitraum (TFM ab 2021, GB ab 2016), Umgang mit grauer Literatur und die
+  getrennte Kontextsuche zur weiteren Datenqualität (Block D):
   Vorschläge im Suchprotokoll, Abschnitt 3.0a.
 
 ## Stand der Arbeitspakete
@@ -291,7 +291,7 @@ Der Lehrstuhl verlangt, die Nutzung von KI-Tools im Anhang anzugeben.
 | 25.11.2026 | GitHub Copilot in VS Code (PC) | Auf Nutzerwunsch die erste Suchrunde als vorläufig beendet dokumentiert, lokale RIS-Exporte anhand von DOI und Titeln auf Überschneidungen geprüft und die Gesprächsunterlage aktualisiert; keine Zotero-Einträge gelöscht oder zusammengeführt |
 | 30.11.2026 | GitHub Copilot in VS Code (Rechner nicht angegeben) | Suchbegriffe anhand von Titel und Abstract ausgewählter lokaler Ausgangsarbeiten mit Fundstellen abgeglichen und Entwürfe für die Rücksprache überarbeitet; keine Datenbanksuche durchgeführt |
 | 26.11.2026 | GitHub Copilot in VS Code (PC) | Gesprächsunterlage für den Betreuungstermin redaktionell in die Ich-Form überarbeitet; kein Kapiteltext erstellt. Die Änderung liegt nur in einem lokalen Git-Stash am PC |
-| 01.12.2026 | GitHub Copilot in VS Code (PC) | Rückmeldung des Betreuers zu den Suchstrings ausgewertet; überarbeitete Hauptsuche (Blöcke, Kombinationen, Zeitraum, graue Literatur, Datenbanken) als Vorschlag ins Suchprotokoll eingetragen und Antwortentwurf an den Betreuer formuliert, auch als `writing/Suchstrings.tex` mit Platzhaltern für Trefferzahlen und Abfragedaten. Entscheidungen durch den Nutzer; keine Datenbanksuche durchgeführt |
+| 01.12.2026 | GitHub Copilot in VS Code (PC) | Rückmeldung des Betreuers zu den Suchstrings ausgewertet; überarbeitete Hauptsuche (Blöcke, Kombinationen, Zeitraum, graue Literatur, Datenbanken) als Vorschlag ins Suchprotokoll eingetragen und Antwortentwurf an den Betreuer formuliert, auch als `writing/Suchstrings.tex` mit Platzhaltern für Trefferzahlen und Abfragedaten. Früheste arXiv-Einträge zu den Begriffen aus Block A und das Einreichungsdatum von XGBoost über die arXiv-API geprüft. Entscheidungen durch den Nutzer; keine Datenbanksuche durchgeführt |
 
 Frühere Nutzung (Recherche, Exposé, Pilotcode) bitte nachtragen.
 

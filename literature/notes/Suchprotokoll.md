@@ -170,8 +170,8 @@ und AISeL. Die Rückmeldung:
 - Die alten Einzelsuchen als kurze Vorrecherche beschreiben.
 
 **Entscheidungen des Nutzers vom 01.12.2026 (PC):** AND-Kernsuche plus zwei
-Einzelstränge; getrennte Zeiträume für den GB- und den TFM-Strang; für die
-Begriffe zur Datenqualität zwei Varianten zur Auswahl.
+Einzelstränge; Untergrenze 2021 für H1 und H2 und 2016 für H3; die Begriffe
+zur Datenqualität kommen in einen eigenen Block D mit getrennter Kontextsuche.
 
 **Suchblöcke.** Block C ist in allen Suchen identisch.
 
@@ -188,9 +188,9 @@ prüfen, ob es unpassende Treffer erzeugt; eine Streichung im Log begründen.
 
 | ID | Kombination | Zweck | Zeitraum |
 |---|---|---|---|
-| H1 | A AND B AND C | Kernsuche: Arbeiten, die beide Modellansätze und fehlende Merkmalswerte nennen | 2022 bis Abfragedatum |
-| H2 | A AND C | Strang Tabular Foundation Models | 2022 bis Abfragedatum |
-| H3 | B AND C | Strang Gradient Boosting | 2017 bis Abfragedatum |
+| H1 | A AND B AND C | Kernsuche: Arbeiten, die beide Modellansätze und fehlende Merkmalswerte nennen | 2021 bis Abfragedatum |
+| H2 | A AND C | Strang Tabular Foundation Models | 2021 bis Abfragedatum |
+| H3 | B AND C | Strang Gradient Boosting | 2016 bis Abfragedatum |
 
 Bei gleichen Suchfeldern ist jeder Treffer von H1 auch in H2 und H3
 enthalten. H1 wird trotzdem getrennt ausgewiesen, weil es die Arbeiten mit
@@ -201,32 +201,47 @@ laut Nutzer 2 525 Treffer). Ob H3 auf Titel, Abstract und Schlagwörter
 begrenzt oder anders eingegrenzt wird, ist nach den ersten Trefferzahlen mit
 dem Betreuer zu klären und zu begründen.
 
-**Begriffe zur Datenqualität (`"outliers"`, `"corruption"`), zwei Varianten:**
+**Begriffe zur Datenqualität: getrennte Kontextsuche.** Laut Nutzer hat der
+Betreuer im Gespräch am 27.11. Begriffe wie „outliers“, „noisy data“ und
+„corruption“ genannt. Sie bezeichnen keine fehlenden Merkmalswerte und kommen
+deshalb nicht in Block C, sondern in einen eigenen Block D, der für beide
+Modellansätze gleich ist:
 
-- Variante 1: Die Begriffe entfallen. Sie bezeichnen keine fehlenden
-  Merkmalswerte; die Suche bleibt beim Gegenstand von FF1.
-- Variante 2: Die Begriffe wandern in eine getrennte Kontextsuche mit einem
-  eigenen Block D, der für beide Modellansätze gleich ist:
-  `"data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"`.
-  Kombinationen: K1 = A AND B AND D, K2 = A AND D, K3 = B AND D. Die Treffer
-  dienen nur der Einordnung und Abgrenzung und gehen nicht in die Synthese zu
-  FF1 ein. Für K3 ist eine hohe Zahl themenfremder Treffer zu erwarten.
+| Block | Begriffe |
+|---|---|
+| D Weitere Datenqualität | `"data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"` |
 
-Welche Variante gilt, ist offen und hängt von der Antwort des Betreuers ab.
+| ID | Kombination | Zeitraum |
+|---|---|---|
+| K1 | A AND B AND D | 2021 bis Abfragedatum |
+| K2 | A AND D | 2021 bis Abfragedatum |
+| K3 | B AND D | 2016 bis Abfragedatum |
 
-**Zeitraum (Vorschlag, mit dem Betreuer zu bestätigen).** Die Jahre sind nur
-an den Einträgen in `writing/references.bib` geprüft, nicht am Volltext.
+Die Treffer dienen nur der Einordnung und Abgrenzung und gehen nicht in die
+Synthese zu FF1 ein. Für K3 ist eine hohe Zahl themenfremder Treffer zu
+erwarten. Ob der Betreuer die Kontextsuche so möchte, wird in der Mail
+gefragt. Verworfen wurden die Aufnahme der Begriffe in Block C (C wäre kein
+Block zu fehlenden Merkmalswerten mehr, H3 würde stark anwachsen) und das
+ersatzlose Streichen.
 
-- H1 und H2 ab 2022: Der erste TabPFN-Preprint trägt die arXiv-Nummer
-  2207.01848 (Eintrag `hollmann_tabpfn_2023`). Da H1 den Block A verlangt,
-  gilt die Grenze auch dort. Der PFN-Preprint (arXiv 2112.10510, Eintrag
-  `muller_transformers_2024`, dort als „Published at ICLR 2022“ vermerkt)
-  liegt mit Dezember 2021 vor dieser Grenze. Er ist Grundlage und kein Ziel
-  der FF1-Suche. Soll `"prior-data fitted"` vollständig abgedeckt sein, wäre
-  2021 die passende Untergrenze.
-- H3 ab 2017: Erscheinungsjahr von LightGBM (Eintrag `ke2017lightgbm`).
-  Ältere Arbeiten zu Gradient Boosting fallen dadurch aus der Datenbanksuche
-  und werden bei Bedarf als Grundlage gezielt ergänzt (Abschnitte 3.3 und 8a).
+**Zeitraum (Vorschlag, mit dem Betreuer zu bestätigen).** Geprüft am
+01.12.2026 über die arXiv-API und an `writing/references.bib`, nicht am
+Volltext und nicht in anderen Datenbanken.
+
+- H1, H2, K1 und K2 ab 2021: Der früheste arXiv-Treffer zu
+  `"prior-data fitted"` (alle Felder) ist der PFN-Preprint 2112.10510,
+  eingereicht am 20.12.2021 (Eintrag `muller_transformers_2024`). Der erste
+  TabPFN-Preprint 2207.01848 folgte am 05.07.2022. Zu
+  `"tabular foundation model"` beziehungsweise `"tabular foundation models"`
+  liegen die frühesten arXiv-Treffer im Juli 2023. Da H1 und K1 den Block A
+  verlangen, gilt die Grenze auch dort.
+- H3 und K3 ab 2016: XGBoost ist die früheste der in Block B genannten
+  Bibliotheken (arXiv 1603.02754, eingereicht am 09.03.2016, dort als KDD'16
+  vermerkt, DOI 10.1145/2939672.2939785). LightGBM folgte 2017 (Eintrag
+  `ke2017lightgbm`). Das Erscheinungsjahr von CatBoost ist nicht geprüft.
+  XGBoost hat noch keinen Eintrag in `references.bib`. Ältere Arbeiten zu
+  Gradient Boosting werden bei Bedarf als Grundlage gezielt ergänzt
+  (Abschnitte 3.3 und 8a).
 - Obergrenze ist jeweils das Abfragedatum, das je Datenbank im Log steht.
 
 **Graue Literatur (Vorschlag).** arXiv-Preprints und technische Berichte
@@ -242,15 +257,15 @@ aufgenommen.
 Eingabe, die Suchfelder und den Zeitraumfilter im Such-Log (Abschnitt 7)
 festhalten. Nulltreffer ebenfalls eintragen.
 
-| Datenbank | Abfragedatum | Suchfelder | H1 | H2 | H3 |
-|---|---|---|---|---|---|
-| DBLP | | | | | |
-| arXiv | | | | | |
-| IEEE Xplore | | | | | |
-| ACM Digital Library | | | | | |
-| Web of Science | | | | | |
-| EBSCO | | | | | |
-| AISeL | | | | | |
+| Datenbank | Abfragedatum | Suchfelder | H1 | H2 | H3 | K1 | K2 | K3 |
+|---|---|---|---|---|---|---|---|---|
+| DBLP | | | | | | | | |
+| arXiv | | | | | | | | |
+| IEEE Xplore | | | | | | | | |
+| ACM Digital Library | | | | | | | | |
+| Web of Science | | | | | | | | |
+| EBSCO | | | | | | | | |
+| AISeL | | | | | | | | |
 
 **Einordnung der bisherigen Suchläufe.** Die Einzelsuchen vom 25.11.2026 in
 Google Scholar, arXiv und IEEE Xplore (Abschnitte 3.1 bis 3.2 und Such-Log in
