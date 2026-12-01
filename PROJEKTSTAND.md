@@ -86,10 +86,10 @@ Mit dem Betreuer zu klären:
   nicht ausreichend. Die überarbeitete Hauptsuche (drei Blöcke, Suchen H1 bis
   H3, Zeitraum, graue Literatur, Datenbanken) steht als Vorschlag im
   [Suchprotokoll](literature/notes/Suchprotokoll.md), Abschnitte 3.0a und 4.
-  DBLP ist am 01.12.2026 gezählt (Suchprotokoll Abschnitt 7.3: H1 und H2
-  ohne Block D je 0 Treffer), die übrigen DBLP-Zahlen passen nicht zum
-  Zotero-Ordner und sind neu zu zählen; die übrigen Datenbanken stehen aus,
-  gesichtet ist noch nichts.
+  DBLP ist am 01.12.2026 gezählt und an Bildschirmfotos der Ergebnisseiten
+  geprüft (Suchprotokoll Abschnitt 7.3: H1 0, H2 0, H3 18; mit Block D 0, 4
+  und 35); die übrigen Datenbanken stehen aus, gesichtet ist noch nichts. Der
+  Zotero-Ordner zu DBLP ist unvollständig und vor dem Sichten neu anzulegen.
   Die Einzelsuchen vom 25.11. gelten als explorative Vorrecherche.
 - Stand 30.11.2026: Die erste Suchrunde in Google Scholar, arXiv und IEEE
   Xplore ist dokumentiert; nach dem Betreuungsgespräch soll ein gebündelter
