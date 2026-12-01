@@ -1014,6 +1014,15 @@ kommen (Teilsuche `gradient boosting|boosted` mit D):
 Von den beiden Robust-GBDT-Einträgen liegt im Ordner nur einer. Die fehlenden
 Treffer werden nur gebraucht, wenn Block D in der Suche bleibt.
 
+Nachtrag vom 01.12.2026, etwa 21:35 Uhr: Der Nutzer hat Treffer nachgetragen;
+der Ordner enthält jetzt 35 Einträge (erneut nur lesend geprüft). Fünf der
+acht Titel sind vorhanden. Es fehlen weiterhin „On a Robust Gradient Boosting
+Scheme Based on Aggregation Functions Insensitive to Outliers“ (2022) und
+„Improving Supervised Outlier Detection … An Extension of Extreme Gradient
+Boosting Outlier Detection by GANs“ (2021). Ein neuer Eintrag heißt nur
+`paper-136.pdf` und hat keine bibliografischen Angaben; vermutlich ist das
+der Birdcall-Beitrag (CLEF Working Notes 2021), geprüft ist das nicht.
+
 ## 8. Rückwärts- und Vorwärtssuche
 
 | Datum | Ausgangsarbeit | Richtung | Geprüft | Neue Kandidaten |
