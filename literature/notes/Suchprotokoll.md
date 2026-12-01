@@ -467,14 +467,19 @@ oder auch eine zusätzliche Suche mit denselben Suchstrings), wird in der Mail
 gefragt und ist offen. Trefferzahlen aus Google Scholar gehen nicht in die
 Übersicht der Hauptsuche ein.
 
-DBLP unterscheidet sich von den anderen Datenbanken. Die folgenden Angaben
-sind nicht an der DBLP-Hilfeseite geprüft (die Seite war am 01.12.2026
-automatisiert nicht abrufbar) und vor der Suche dort nachzulesen: DBLP
-durchsucht bibliografische Angaben wie Titel, Autoren und Publikationsort,
-keine Abstracts oder Volltexte, und hat eine eigene Suchsyntax. Die
-Suchstrings lassen sich deshalb voraussichtlich nicht unverändert eingeben
-und müssen in einfachere Anfragen zerlegt werden. Die tatsächlichen Eingaben
-im Such-Log festhalten.
+DBLP unterscheidet sich von den anderen Datenbanken. Die Suchsyntax stammt
+aus dem Suchmaschinen-Auszug der DBLP-Hilfe „How to use the dblp search?“
+(https://dblp.org/faq/1474589, abgerufen am 01.12.2026 nur als Auszug, die
+Seite selbst war automatisiert nicht abrufbar): Standard ist eine
+Präfixsuche ohne Beachtung der Groß- und Kleinschreibung; ein angehängtes `$`
+erzwingt das exakte Wort; Leerzeichen bedeuten AND; der senkrechte Strich `|`
+bedeutet OR; Phrasensuche und NOT sind abgeschaltet, Phrasen werden als
+Präfixsuche behandelt. Nicht geprüft ist, welche Felder DBLP durchsucht
+(angenommen: bibliografische Angaben wie Titel, Autoren und Publikationsort,
+keine Abstracts oder Volltexte) und wie `|` und Leerzeichen zusammen
+ausgewertet werden. Die Suchstrings lassen sich deshalb nicht unverändert
+eingeben und müssen in einfachere Anfragen zerlegt werden. Die tatsächlichen
+Eingaben im Such-Log festhalten.
 
 Scopus war trotz VPN nur als Preview zugänglich; das
 [DBIS der Uni Regensburg](https://dbis.ur.de/UBR/resources/3636) meldet
