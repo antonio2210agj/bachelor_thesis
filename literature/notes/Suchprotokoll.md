@@ -171,7 +171,8 @@ und AISeL. Die Rückmeldung:
 
 **Entscheidungen des Nutzers vom 01.12.2026 (PC):** AND-Kernsuche plus zwei
 Einzelstränge; Untergrenze 2021 für H1 und H2 und 2016 für H3; die Begriffe
-zur Datenqualität kommen in einen eigenen Block D mit getrennter Kontextsuche.
+zur Datenqualität kommen in einen eigenen Block D, der mit OR an Block C
+angehängt wird; jede Suche wird ohne und mit Block D ausgewiesen.
 
 **Suchblöcke.** Block C ist in allen Suchen identisch.
 
@@ -201,41 +202,47 @@ laut Nutzer 2 525 Treffer). Ob H3 auf Titel, Abstract und Schlagwörter
 begrenzt oder anders eingegrenzt wird, ist nach den ersten Trefferzahlen mit
 dem Betreuer zu klären und zu begründen.
 
-**Begriffe zur Datenqualität: getrennte Kontextsuche.** Laut Nutzer hat der
-Betreuer im Gespräch am 27.11. Begriffe wie „outliers“, „noisy data“ und
-„corruption“ genannt. Sie bezeichnen keine fehlenden Merkmalswerte und kommen
-deshalb nicht in Block C, sondern in einen eigenen Block D, der für beide
-Modellansätze gleich ist:
+**Begriffe zur Datenqualität: Block D als Erweiterung (angedacht).** Laut
+Nutzer hat der Betreuer im Gespräch am 27.11. Begriffe wie „outliers“,
+„noisy data“ und „corruption“ genannt. Sie bezeichnen keine fehlenden
+Merkmalswerte und kommen deshalb nicht in Block C, sondern in einen eigenen
+Block D, der für beide Modellansätze gleich ist:
 
 | Block | Begriffe |
 |---|---|
 | D Weitere Datenqualität | `"data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"` |
 
-| ID | Kombination | Zeitraum |
+| ID | Ohne Block D | Erweitert um Block D |
 |---|---|---|
-| K1 | A AND B AND D | 2021 bis Abfragedatum |
-| K2 | A AND D | 2021 bis Abfragedatum |
-| K3 | B AND D | 2016 bis Abfragedatum |
+| H1 | A AND B AND C | A AND B AND (C OR D) |
+| H2 | A AND C | A AND (C OR D) |
+| H3 | B AND C | B AND (C OR D) |
 
-Die Treffer dienen nur der Einordnung und Abgrenzung und gehen nicht in die
-Synthese zu FF1 ein. Für K3 ist eine hohe Zahl themenfremder Treffer zu
-erwarten. Ob der Betreuer die Kontextsuche so möchte, wird in der Mail
-gefragt. Verworfen wurden die Aufnahme der Begriffe in Block C (C wäre kein
-Block zu fehlenden Merkmalswerten mehr, H3 würde stark anwachsen) und das
-ersatzlose Streichen.
+Block D wird mit OR an Block C angehängt, weil eine zusätzliche
+AND-Verknüpfung nur Arbeiten fände, die fehlende Werte und ein weiteres
+Datenqualitätsmerkmal zugleich nennen. Jede Suche wird ohne und mit Block D
+durchgeführt und getrennt ausgewiesen; die Differenz zeigt, wie viele Treffer
+Block D zusätzlich bringt. Für H3 mit Block D ist eine hohe Zahl themenfremder
+Treffer zu erwarten. Treffer, die nur über Block D gefunden werden, betreffen
+keine fehlenden Merkmalswerte und erfüllen das Einschlusskriterium E1 aus
+Abschnitt 5 nicht; ihre Rolle (Einordnung und Abgrenzung oder mehr) ist mit
+dem Betreuer zu klären. Ob er Block D so möchte, wird in der Mail gefragt.
+Verworfen wurden die Aufnahme der Begriffe in Block C, getrennte
+Kontextsuchen (A AND D und so weiter) und das ersatzlose Streichen.
 
 **Zeitraum (Vorschlag, mit dem Betreuer zu bestätigen).** Geprüft am
 01.12.2026 über die arXiv-API und an `writing/references.bib`, nicht am
-Volltext und nicht in anderen Datenbanken.
+Volltext und nicht in anderen Datenbanken. Die Grenzen gelten jeweils ohne
+und mit Block D.
 
-- H1, H2, K1 und K2 ab 2021: Der früheste arXiv-Treffer zu
+- H1 und H2 ab 2021: Der früheste arXiv-Treffer zu
   `"prior-data fitted"` (alle Felder) ist der PFN-Preprint 2112.10510,
   eingereicht am 20.12.2021 (Eintrag `muller_transformers_2024`). Der erste
   TabPFN-Preprint 2207.01848 folgte am 05.07.2022. Zu
   `"tabular foundation model"` beziehungsweise `"tabular foundation models"`
-  liegen die frühesten arXiv-Treffer im Juli 2023. Da H1 und K1 den Block A
-  verlangen, gilt die Grenze auch dort.
-- H3 und K3 ab 2016: XGBoost ist die früheste der in Block B genannten
+  liegen die frühesten arXiv-Treffer im Juli 2023. Da H1 den Block A
+  verlangt, gilt die Grenze auch dort.
+- H3 ab 2016: XGBoost ist die früheste der in Block B genannten
   Bibliotheken (arXiv 1603.02754, eingereicht am 09.03.2016, dort als KDD'16
   vermerkt, DOI 10.1145/2939672.2939785). LightGBM folgte 2017 (Eintrag
   `ke2017lightgbm`). Das Erscheinungsjahr von CatBoost ist nicht geprüft.
@@ -257,7 +264,7 @@ aufgenommen.
 Eingabe, die Suchfelder und den Zeitraumfilter im Such-Log (Abschnitt 7)
 festhalten. Nulltreffer ebenfalls eintragen.
 
-| Datenbank | Abfragedatum | Suchfelder | H1 | H2 | H3 | K1 | K2 | K3 |
+| Datenbank | Abfragedatum | Suchfelder | H1 | H1 mit D | H2 | H2 mit D | H3 | H3 mit D |
 |---|---|---|---|---|---|---|---|---|
 | DBLP | | | | | | | | |
 | arXiv | | | | | | | | |
