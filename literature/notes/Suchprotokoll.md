@@ -1023,6 +1023,13 @@ Boosting Outlier Detection by GANs“ (2021). Ein neuer Eintrag heißt nur
 `paper-136.pdf` und hat keine bibliografischen Angaben; vermutlich ist das
 der Birdcall-Beitrag (CLEF Working Notes 2021), geprüft ist das nicht.
 
+Stand etwa 21:40 Uhr: Der Ordner enthält 37 Einträge; die beiden fehlenden
+Titel sind nachgetragen. Damit liegen alle acht Treffer im Ordner. Der
+Eintrag `paper-136.pdf` ist laut Nutzer der Birdcall-Beitrag; Titel, Autoren
+und Jahr sind dort noch nicht eingetragen. 37 entspricht den 39
+DBLP-Datensätzen im Zeitraum (4 aus H2 mit D, 35 aus H3 mit D) abzüglich der
+zwei Paare, die in Zotero je ein Eintrag sind.
+
 ## 8. Rückwärts- und Vorwärtssuche
 
 | Datum | Ausgangsarbeit | Richtung | Geprüft | Neue Kandidaten |
