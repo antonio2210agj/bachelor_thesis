@@ -262,6 +262,21 @@ dient nur der Beschreibung eines Verarbeitungsprinzips, nicht als empirischer
 Befund. Abschlussarbeiten, Blogbeiträge und Foliensätze werden nicht
 aufgenommen.
 
+Grundlage dieser Regeln (geprüft am 01.12.2026 an den PDFs in `Methodik/`):
+Die Lehrstuhlfolien „Präsentation wiss Arbeiten“ führen auf Folie 3 („Welche
+Literatur?“) Preprints (arXiv) als nicht begutachtet mit dem Zweck „nur wenn
+es keine publizierte Fassung gibt“ und Reports als teilweise begutachtet. Die
+getrennte Einordnung von Entwicklerberichten ist eine Arbeitsregel dieses
+Projekts. Der Ausschluss von Abschlussarbeiten, Blogbeiträgen und
+Foliensätzen ist ein Vorschlag der Assistenz ohne Quelle. Die Beispieltabelle
+in „Forschungsmethoden der Wirtschaftsinformatik“, Folie 17, schließt
+„Preprints ohne Begutachtung“ aus und begründet ihren Zeitraum mit der ersten
+Verwendung des Begriffs im Feld; die Aufnahme von Preprints weicht davon ab
+und stützt sich auf den Hinweis des Betreuers, graue Literatur könne für
+Tabular Foundation Models sehr relevant sein. Eine methodische Quelle zum
+Umgang mit grauer Literatur ist nicht geprüft. Ob die Regeln dem Betreuer
+genügen, wird in der Mail gefragt.
+
 **Trefferübersicht (vom Nutzer auszufüllen).** Je Datenbank die tatsächliche
 Eingabe, die Suchfelder und den Zeitraumfilter im Such-Log (Abschnitt 7)
 festhalten. Nulltreffer ebenfalls eintragen.
