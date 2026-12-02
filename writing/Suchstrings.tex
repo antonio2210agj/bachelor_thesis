@@ -6,6 +6,7 @@
 \usepackage[margin=2.2cm]{geometry}
 \usepackage{microtype}
 \usepackage{enumitem}
+\usepackage{array}
 \usepackage[hidelinks]{hyperref}
 
 \setlength{\parindent}{0pt}
@@ -21,7 +22,7 @@
 \title{Überarbeitete Suchstrategie\\
 \large Literaturrecherche zur Bachelorarbeit}
 \author{Marco Garcia Jung}
-\date{01.12.2026}
+\date{02.12.2026}
 
 \begin{document}
 \maketitle
@@ -82,10 +83,6 @@ weiteres Datenqualitätsmerkmal zugleich nennen. Ich habe jede Suche einmal
 ohne und einmal mit Block D durchgeführt. In der Treffertabelle steht die
 Zahl mit Block D in Klammern.
 
-\textbf{Frage:} Ist es sinnvoll, Block D so in die Suche aufzunehmen? Oder
-soll ich bei Block C bleiben, weil meine Arbeit nur fehlende Merkmalswerte
-untersucht?
-
 \section*{3. Zeitraum}
 
 \begin{itemize}
@@ -113,18 +110,11 @@ nur, wenn es keine publizierte Fassung gibt.
   Studien ein.
 \end{itemize}
 
-\textbf{Frage:} Reicht das als Umgang mit grauer Literatur, oder erwartest du
-mehr, zum Beispiel eine eigene Suche nach grauer Literatur außerhalb von
-arXiv oder eigene Qualitätskriterien für nicht begutachtete Arbeiten?
-
 \section*{5. Datenbanken und Treffer}
 
 Hauptsuche: DBLP, arXiv, IEEE Xplore, ACM Digital Library, Web of Science,
-EBSCO und AISeL. Google Scholar nutze ich nur noch ergänzend.
-
-\textbf{Frage:} Wie meinst du \glqq ergänzend\grqq{} bei Google Scholar
-genau? Soll ich es nur für die Vorwärtssuche zu den ausgewählten Arbeiten
-nutzen, oder auch als zusätzliche Suche mit denselben Suchstrings?
+EBSCO und AISeL. Google Scholar nutze ich nur noch ergänzend und nicht für
+die Trefferzahlen.
 
 Treffer je Suche; in Klammern die Zahl mit Block D:
 
@@ -142,45 +132,43 @@ AISeL & 02.12.2026 & All Fields & 2 (2) & 3 (3) & 165 (317) \\
 \hline
 \end{tabular}
 
-\textbf{arXiv:} Erweiterte Suche, Feld \glqq All fields\grqq. Jeder Block
-steht mit seinen OR-Verknüpfungen in einer eigenen Suchzeile, die Zeilen sind
-mit AND verknüpft. Den Zeitraum habe ich als Datumsbereich gesetzt (2021 bzw.
-2016 bis Ende 2026).
-
-\textbf{IEEE Xplore:} Command Search, Feld \glqq All Metadata\grqq{} vor
-jedem Suchbegriff. Klammern, AND, OR und Phrasen habe ich unverändert
-übernommen, den Zeitraum über den Jahresfilter gesetzt.
-
-\textbf{Frage:} H3 liefert in IEEE Xplore 2\,732 Treffer, mit Block D
-6\,696. Soll ich H3 dort auf Titel und Abstract eingrenzen, oder wie soll ich
-mit dieser Menge umgehen?
-
-\textbf{ACM Digital Library:} Suche in Titel und Abstract über die
-Feldpräfixe \texttt{Title:} und \texttt{Abstract:}. Klammern, AND, OR und
-Phrasen habe ich unverändert übernommen, den Zeitraum über das
-Publikationsdatum gesetzt. Durchsucht ist die voreingestellte Sammlung
-\glqq The ACM Full-Text Collection\grqq; den \glqq ACM Guide to Computing
-Literature\grqq{} habe ich nicht zusätzlich einbezogen.
-
-\textbf{Web of Science:} Core Collection, Feld \texttt{TS=} (Topic: Titel,
-Abstract und Schlagwörter). Klammern, AND, OR und Phrasen habe ich
-unverändert übernommen, den Zeitraum über die Publikationsjahre gesetzt.
-Auch hier ist H3 mit 1\,374 Treffern groß.
-
-\textbf{EBSCO:} EBSCOhost, Datenbank Business Source Complete. Jeden Block
-habe ich in Titel (TI), Abstract (AB) und Schlagwörtern (KW) gesucht, ohne
-Volltextfilter und ohne Filter auf begutachtete Arbeiten. Den Zeitraum habe
-ich über das Publikationsdatum gesetzt.
-
-\textbf{AISeL:} Advanced Search, Feld \glqq All Fields\grqq, je Block eine
-Suchzeile, die Zeilen mit AND verknüpft, ohne Filter auf begutachtete
-Arbeiten. AISeL bietet kein gemeinsames Feld für Titel, Abstract und
-Schlagwörter; \glqq All Fields\grqq{} schließt den Volltext ein und ist damit
-breiter als die Suchfelder der anderen Datenbanken.
-
 Die Trefferzahlen der Datenbanken sind nicht direkt vergleichbar, weil sich
 die durchsuchten Felder unterscheiden, und nicht addierbar, weil dieselbe
-Arbeit in mehreren Datenbanken vorkommen kann.
+Arbeit in mehreren Datenbanken vorkommen kann. Die Treffer sind gezählt,
+aber noch nicht gesichtet.
+
+\section*{6. Umsetzung in den Datenbanken}
+
+In IEEE Xplore, ACM Digital Library, Web of Science und EBSCO habe ich die
+Suchstrings mit Klammern, AND, OR und Phrasen unverändert eingegeben und nur
+die Feldangabe angepasst. In arXiv und AISeL steht jeder Block in einer
+eigenen Suchzeile, die Zeilen sind mit AND verknüpft. In DBLP musste ich die
+Suchen zerlegen (siehe unten).
+
+\begin{tabular}{@{}>{\raggedright}p{2.7cm}>{\raggedright}p{5.6cm}>{\raggedright\arraybackslash}p{7.2cm}@{}}
+\hline
+Datenbank & Suchmodus und Felder & Zeitraum und Besonderheiten \\
+\hline
+arXiv & Erweiterte Suche, \glqq All fields\grqq &
+Datumsbereich 2021 bzw. 2016 bis Ende 2026 \\
+IEEE Xplore & Command Search, \glqq All Metadata\grqq{} vor jedem Begriff &
+Jahresfilter \\
+ACM Digital Library & Feldpräfixe \texttt{Title:} und \texttt{Abstract:} &
+Publikationsdatum; nur die voreingestellte \glqq ACM Full-Text
+Collection\grqq, ohne \glqq ACM Guide to Computing Literature\grqq \\
+Web of Science & Core Collection, \texttt{TS=} (Titel, Abstract,
+Schlagwörter) & Publikationsjahre \\
+EBSCO & EBSCOhost, Business Source Complete; Titel (TI), Abstract (AB),
+Schlagwörter (KW) & Publikationsdatum; ohne Volltextfilter und ohne Filter
+auf begutachtete Arbeiten \\
+AISeL & Advanced Search, \glqq All Fields\grqq &
+Datumsbereich; ohne Filter auf begutachtete Arbeiten. \glqq All
+Fields\grqq{} schließt den Volltext ein und ist breiter als die Felder der
+anderen Datenbanken \\
+DBLP & Einfache Suche, bibliografische Angaben &
+Jahre an den Ergebnislisten geprüft; Suchen in Teilsuchen zerlegt \\
+\hline
+\end{tabular}
 
 \subsection*{DBLP: Umsetzung der Suchen}
 
