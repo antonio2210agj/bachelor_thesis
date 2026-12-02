@@ -1,6 +1,6 @@
 # Suchstrings der Hauptsuche im Wortlaut
 
-Ergänzung zum [Suchprotokoll](./Suchprotokoll.md), Abschnitte 7.4 bis 7.6.
+Ergänzung zum [Suchprotokoll](./Suchprotokoll.md), Abschnitte 7.4 bis 7.9.
 Material für Anhang A.
 
 Stand 02.12.2026 (PC). Die folgenden Eingaben und Zahlen hat der Nutzer am
@@ -19,8 +19,13 @@ Hinweise:
   diese Zahl steht im Suchprotokoll und in der Übersicht. Der Widerspruch ist
   an der Datenbank zu klären.
 - DBLP: Die Teilsuchen stehen im Suchprotokoll, Abschnitt 7.3.
-- Web of Science, EBSCOhost und AISeL: Im Wortlaut liegt bisher nur die
-  Eingabe für H1 ohne Block D vor (Suchprotokoll, Abschnitte 7.7 bis 7.9).
+- AISeL: Wie bei arXiv stand laut Nutzer jeder Block in einer eigenen
+  Suchzeile.
+- Web of Science: Bei den Suchen mit Block D sind C und D als zwei mit OR
+  verbundene Klammern geschrieben, in den übrigen Datenbanken stehen die
+  Begriffe aus D in derselben Klammer wie C. Die Logik ist dieselbe.
+- Die Abschnitte 1 bis 3 und 4 bis 6 hat der Nutzer in zwei Teilen
+  mitgeteilt.
 
 ---
 
@@ -169,4 +174,139 @@ Hinweise:
 
 ```
 (Title:("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR Abstract:("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")) AND (Title:("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption") OR Abstract:("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"))
+```
+
+## 4. Web of Science (Core Collection, Editions: All)
+
+- **Abfragedatum:** 02.12.2026
+- **Suchfeld:** `TS=` (Topic: Titel, Abstract, Author Keywords, Keywords Plus)
+- **Zeiträume:** H1 & H2: `2021–2026` | H3: `2016–2026`
+
+### H1 (Kernsuche) – 2021–2026
+
+- **H1 ohne Block D (`A AND B AND C`) — 11 Treffer:**
+
+```
+TS=(("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") AND ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+- **H1 mit Block D (`A AND B AND (C OR D)`) — 17 Treffer:**
+
+```
+TS=(("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") AND ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") AND (("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR ("data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption")))
+```
+
+### H2 (Tabular Foundation Models) – 2021–2026
+
+- **H2 ohne Block D (`A AND C`) — 22 Treffer:**
+
+```
+TS=(("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+- **H2 mit Block D (`A AND (C OR D)`) — 47 Treffer:**
+
+```
+TS=(("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") AND (("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR ("data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption")))
+```
+
+### H3 (Gradient Boosting) – 2016–2026
+
+- **H3 ohne Block D (`B AND C`) — 1.374 Treffer:**
+
+```
+TS=(("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+- **H3 mit Block D (`B AND (C OR D)`) — 3.759 Treffer:**
+
+```
+TS=(("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") AND (("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR ("data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption")))
+```
+
+## 5. EBSCOhost (Business Source Complete)
+
+- **Abfragedatum:** 02.12.2026
+- **Suchfelder:** `TI` (Titel), `AB` (Abstract), `KW` (Keywords) – ohne Volltext-Filter
+- **Zeiträume:** H1 & H2: `01/2021–12/2026` | H3: `01/2016–12/2026`
+
+### H1 (Kernsuche) – 2021–2026
+
+- **H1 ohne Block D (`A AND B AND C`) — 0 Treffer:**
+
+```
+(TI ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") OR AB ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") OR KW ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")) AND (TI ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR AB ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR KW ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")) AND (TI ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR AB ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR KW ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+- **H1 mit Block D (`A AND B AND (C OR D)`) — 0 Treffer:**
+
+```
+(TI ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") OR AB ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") OR KW ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")) AND (TI ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR AB ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR KW ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")) AND (TI ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption") OR AB ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption") OR KW ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"))
+```
+
+### H2 (Tabular Foundation Models) – 2021–2026
+
+- **H2 ohne Block D (`A AND C`) — 0 Treffer:**
+
+```
+(TI ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") OR AB ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") OR KW ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")) AND (TI ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR AB ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR KW ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+- **H2 mit Block D (`A AND (C OR D)`) — 0 Treffer:**
+
+```
+(TI ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") OR AB ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") OR KW ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")) AND (TI ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption") OR AB ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption") OR KW ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"))
+```
+
+### H3 (Gradient Boosting) – 2016–2026
+
+- **H3 ohne Block D (`B AND C`) — 72 Treffer:**
+
+```
+(TI ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR AB ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR KW ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")) AND (TI ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR AB ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random") OR KW ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+- **H3 mit Block D (`B AND (C OR D)`) — 230 Treffer:**
+
+```
+(TI ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR AB ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") OR KW ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")) AND (TI ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption") OR AB ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption") OR KW ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"))
+```
+
+## 6. AISeL (AIS Electronic Library)
+
+- **Abfragedatum:** 02.12.2026
+- **Suchfelder:** `All Fields` (Advanced Search, Suchblöcke über native Zeilen mit `AND` verknüpft)
+- **Zeiträume:** H1 & H2: `01.01.2021–31.12.2026` | H3: `01.01.2016–31.12.2026`
+
+### H1 (Kernsuche) – 2021–2026
+
+- **H1 ohne Block D (`A AND B AND C`) — 2 Treffer:**
+
+```
+("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") AND ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random")
+```
+- **H1 mit Block D (`A AND B AND (C OR D)`) — 2 Treffer:**
+
+```
+("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") AND ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption")
+```
+
+### H2 (Tabular Foundation Models) – 2021–2026
+
+- **H2 ohne Block D (`A AND C`) — 3 Treffer:**
+
+```
+("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random")
+```
+- **H2 mit Block D (`A AND (C OR D)`) — 3 Treffer:**
+
+```
+("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption")
+```
+
+### H3 (Gradient Boosting) – 2016–2026
+
+- **H3 ohne Block D (`B AND C`) — 165 Treffer:**
+
+```
+("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random")
+```
+- **H3 mit Block D (`B AND (C OR D)`) — 317 Treffer:**
+
+```
+("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost") AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random" OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption")
 ```

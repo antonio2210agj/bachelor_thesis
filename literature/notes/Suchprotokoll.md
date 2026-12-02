@@ -1203,8 +1203,7 @@ AND ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees"
 AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
 ```
 
-Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
-mitgeteilt.
+Alle sechs Eingaben (H1 bis H3, jeweils ohne und mit Block D) stehen im Wortlaut in [Suchstrings_Hauptsuche.md](./Suchstrings_Hauptsuche.md), so wie der Nutzer sie am 02.12.2026 zusammengestellt hat.
 
 | Suche | Zeitraum | Treffer ohne D | Treffer mit D |
 |---|---|---|---|
@@ -1255,8 +1254,7 @@ AND (TI ("missing values" OR "missing data" OR "missingness" OR "incomplete data
  OR KW ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
 ```
 
-Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
-mitgeteilt.
+Alle sechs Eingaben (H1 bis H3, jeweils ohne und mit Block D) stehen im Wortlaut in [Suchstrings_Hauptsuche.md](./Suchstrings_Hauptsuche.md), so wie der Nutzer sie am 02.12.2026 zusammengestellt hat.
 
 | Suche | Zeitraum | Treffer ohne D | Treffer mit D |
 |---|---|---|---|
@@ -1297,8 +1295,7 @@ AND ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees"
 AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random")
 ```
 
-Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
-mitgeteilt.
+Alle sechs Eingaben (H1 bis H3, jeweils ohne und mit Block D) stehen im Wortlaut in [Suchstrings_Hauptsuche.md](./Suchstrings_Hauptsuche.md), so wie der Nutzer sie am 02.12.2026 zusammengestellt hat.
 
 | Suche | Zeitraum | Treffer ohne D | Treffer mit D |
 |---|---|---|---|
@@ -1340,8 +1337,11 @@ unterscheiden sich.
 
 Vor dem Sichten zu klären: der Umgang mit den großen Treffermengen von H3
 in IEEE Xplore (2 732) und Web of Science (1 374), die Rolle von Block D und
-ob die Suchfelder angeglichen werden. Im Wortlaut dokumentiert ist je
-Datenbank nur die Eingabe für H1 ohne Block D, für DBLP alle Teilsuchen.
+ob die Suchfelder angeglichen werden.
+Die Eingaben aller Suchen stehen im Wortlaut in
+[Suchstrings_Hauptsuche.md](./Suchstrings_Hauptsuche.md), für DBLP in
+Abschnitt 7.3. Sie sind vom Nutzer zusammengestellt und nicht aus dem
+Suchverlauf der Datenbanken kopiert.
 
 ## 8. Rückwärts- und Vorwärtssuche
 

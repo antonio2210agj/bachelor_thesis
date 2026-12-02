@@ -103,10 +103,11 @@ Mit dem Betreuer zu klären:
   „All Fields“ einschließlich Volltext). Damit sind alle sieben Datenbanken
   gezählt (Übersicht in Abschnitt 7.10); gesichtet ist noch nichts. Offen
   sind der Umgang mit den großen Treffermengen von H3, die Rolle von Block D
-  und die unterschiedlichen Suchfelder. Die Eingaben für arXiv, IEEE Xplore
-  und ACM stehen im Wortlaut in
-  [Suchstrings_Hauptsuche.md](literature/notes/Suchstrings_Hauptsuche.md);
-  für Web of Science, EBSCOhost und AISeL liegt nur H1 ohne Block D vor. Bei
+  und die unterschiedlichen Suchfelder. Die Eingaben aller Suchen stehen im
+  Wortlaut in
+  [Suchstrings_Hauptsuche.md](literature/notes/Suchstrings_Hauptsuche.md)
+  (für DBLP im Suchprotokoll, Abschnitt 7.3); sie sind vom Nutzer
+  zusammengestellt und nicht mit dem Suchverlauf der Datenbanken abgeglichen. Bei
   ACM H2 ohne Block D widersprechen sich zwei Angaben des Nutzers (0 und 1).
   Der Zotero-Ordner zu DBLP bleibt laut Nutzer als Rohdatenablage bestehen; die
   dort zunächst fehlenden acht Treffer hat er nachgetragen (37 Einträge, ein
