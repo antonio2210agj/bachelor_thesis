@@ -98,9 +98,13 @@ Mit dem Betreuer zu klären:
   Full-Text Collection). Web of Science ist am 02.12.2026 gezählt (Abschnitt
   7.7: H1 11, H2 22, H3 1 374; mit Block D 17, 47 und 3 759). EBSCOhost
   (nur Business Source Complete) ist am 02.12.2026 gezählt (Abschnitt 7.8:
-  H1 0, H2 0, H3 72; mit Block D 0, 0 und 230). AISeL steht noch aus.
-  Die übrigen Datenbanken stehen aus, gesichtet ist noch nichts. Der
-  Zotero-Ordner zu DBLP bleibt laut Nutzer als Rohdatenablage bestehen; die
+  H1 0, H2 0, H3 72; mit Block D 0, 0 und 230). AISeL ist am 02.12.2026
+  gezählt (Abschnitt 7.9: H1 2, H2 3, H3 165; mit Block D 2, 3 und 317;
+  „All Fields“ einschließlich Volltext). Damit sind alle sieben Datenbanken
+  gezählt (Übersicht in Abschnitt 7.10); gesichtet ist noch nichts. Offen
+  sind der Umgang mit den großen Treffermengen von H3, die Rolle von Block D
+  und die unterschiedlichen Suchfelder.
+  Der Zotero-Ordner zu DBLP bleibt laut Nutzer als Rohdatenablage bestehen; die
   dort zunächst fehlenden acht Treffer hat er nachgetragen (37 Einträge, ein
   Eintrag noch ohne bibliografische Angaben; Suchprotokoll, Abschnitt 7.3).
   Die Einzelsuchen vom 25.11. gelten als explorative Vorrecherche.
@@ -250,11 +254,12 @@ Fragen an den Betreuer:
 
 ## Nächste Schritte
 
-1. Hauptsuche H1 bis H3 in den Datenbanken anwenden (Suchprotokoll,
-   Abschnitt 3.0a): Zugang zu Web of Science, EBSCO und AISeL über das DBIS
-   prüfen, DBLP-Syntax nachlesen, je Datenbank Eingabe, Suchfelder,
-   Zeitraumfilter, Trefferzahl und Abfragedatum eintragen. Danach die
-   überarbeitete Version mit den Trefferzahlen an den Betreuer schicken.
+1. Die überarbeitete Suchstrategie mit den Trefferzahlen aller sieben
+   Datenbanken (`writing/Suchstrings.tex`) fertigstellen und an den Betreuer
+   schicken. Vorher nach Möglichkeit die offenen Gegenproben machen
+   (Suchprotokoll, Abschnitte 7.4 und 7.5). Seine Antwort zu Block D, zu den
+   großen Treffermengen von H3, zu Google Scholar und zur grauen Literatur
+   abwarten, erst dann sichten.
    Forschungsfragen und Versuchsdesign nicht ohne Rücksprache ändern.
 2. Suchläufe und Auswahl dokumentieren; Dubletten prüfen und Kandidaten sichten.
 3. Die neun Matrixzeilen am Volltext prüfen, `?` auflösen, Status fortschreiben;
@@ -308,7 +313,7 @@ Der Lehrstuhl verlangt, die Nutzung von KI-Tools im Anhang anzugeben.
 | 30.11.2026 | GitHub Copilot in VS Code (Rechner nicht angegeben) | Suchbegriffe anhand von Titel und Abstract ausgewählter lokaler Ausgangsarbeiten mit Fundstellen abgeglichen und Entwürfe für die Rücksprache überarbeitet; keine Datenbanksuche durchgeführt |
 | 26.11.2026 | GitHub Copilot in VS Code (PC) | Gesprächsunterlage für den Betreuungstermin redaktionell in die Ich-Form überarbeitet; kein Kapiteltext erstellt. Die Änderung liegt nur in einem lokalen Git-Stash am PC |
 | 01.12.2026 | GitHub Copilot in VS Code (PC) | Rückmeldung des Betreuers zu den Suchstrings ausgewertet; überarbeitete Hauptsuche (Blöcke, Kombinationen, Zeitraum, graue Literatur, Datenbanken) als Vorschlag ins Suchprotokoll eingetragen und Antwortentwurf an den Betreuer formuliert, auch als `writing/Suchstrings.tex` mit Platzhaltern für Trefferzahlen und Abfragedaten. Früheste arXiv-Einträge zu den Begriffen aus Block A und das Einreichungsdatum von XGBoost über die arXiv-API geprüft; Regeln zu grauer Literatur an den Lehrstuhlfolien geprüft; DBLP-Syntax erläutert und die vom Nutzer durchgeführte DBLP-Trefferzählung dokumentiert. Entscheidungen, Suche und Zählung durch den Nutzer |
-| 02.12.2026 | GitHub Copilot in VS Code (PC) | DBLP-Zählung anhand von Bildschirmfotos der Ergebnisseiten nachgerechnet und mit dem Zotero-Ordner abgeglichen; DBLP-Umsetzung in `writing/Suchstrings.tex` als Tabelle dargestellt; Eingabe in die erweiterte arXiv-Suche erläutert und die vom Nutzer durchgeführte arXiv-Trefferzählung dokumentiert und gegen die Vorrecherche auf Plausibilität geprüft. Suche und Zählung durch den Nutzer |
+| 02.12.2026 | GitHub Copilot in VS Code (PC) | DBLP-Zählung anhand von Bildschirmfotos der Ergebnisseiten nachgerechnet und mit dem Zotero-Ordner abgeglichen; DBLP-Umsetzung in `writing/Suchstrings.tex` als Tabelle dargestellt; Eingabe in die erweiterte arXiv-Suche erläutert und die vom Nutzer durchgeführte arXiv-Trefferzählung dokumentiert und gegen die Vorrecherche auf Plausibilität geprüft; ebenso die Trefferzählungen des Nutzers in IEEE Xplore, ACM Digital Library, Web of Science, EBSCOhost und AISeL dokumentiert und in die Übersicht eingetragen. Suche und Zählung durch den Nutzer |
 
 Frühere Nutzung (Recherche, Exposé, Pilotcode) bitte nachtragen.
 

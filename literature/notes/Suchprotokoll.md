@@ -288,7 +288,7 @@ festhalten. Nulltreffer ebenfalls eintragen.
 | ACM Digital Library | 02.12.2026 | Titel und Abstract | 0 | 0 | 1 | 2 | 60 | 145 |
 | Web of Science | 02.12.2026 | Topic (TS=), Core Collection | 11 | 17 | 22 | 47 | 1 374 | 3 759 |
 | EBSCO | 02.12.2026 | TI, AB, KW; Business Source Complete | 0 | 0 | 0 | 0 | 72 | 230 |
-| AISeL | | | | | | | | |
+| AISeL | 02.12.2026 | All Fields | 2 | 2 | 3 | 3 | 165 | 317 |
 
 **Einordnung der bisherigen Suchläufe.** Die Einzelsuchen vom 25.11.2026 in
 Google Scholar, arXiv und IEEE Xplore (Abschnitte 3.1 bis 3.2 und Such-Log in
@@ -1276,6 +1276,72 @@ Abweichungen und offene Punkte:
 - Die Bedeutung der Feldkürzel `TI`, `AB` und `KW` ist nicht an der
   EBSCO-Hilfe geprüft.
 - Die Treffer sind nicht aufgelistet.
+
+### 7.9 Hauptsuche: Trefferzählung in AISeL
+
+Stand 02.12.2026 (PC). Suche und Zählung durch den Nutzer in der AIS
+Electronic Library am 02.12.2026; Eingaben, Einstellungen und Zahlen nach
+seiner Angabe, ohne Bildschirmfotos. Es wurde nur gezählt, nicht gesichtet.
+
+Einstellungen laut Nutzer: Sammlung „AIS Electronic Library (AISeL)“, alle
+Repositories, ohne Filter „Peer-reviewed only“; Advanced Search, Feld „All
+Fields“; je Block eine Suchzeile, die Zeilen mit AND verknüpft; Zeitraum
+über „Date Range“, 01.01.2021 bis 31.12.2026 für H1 und H2 und 01.01.2016
+bis 31.12.2026 für H3.
+
+Mitgeteilte Eingabe für H1 ohne Block D:
+
+```text
+("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")
+AND ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")
+AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random")
+```
+
+Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
+mitgeteilt.
+
+| Suche | Zeitraum | Treffer ohne D | Treffer mit D |
+|---|---|---|---|
+| H1 | 2021 bis 2026 | 2 | 2 |
+| H2 | 2021 bis 2026 | 3 | 3 |
+| H3 | 2016 bis 2026 | 165 | 317 |
+
+Plausibilität: H1 liegt wie erwartet nicht über H2 (2 und 3).
+
+Abweichungen und offene Punkte:
+
+- Suchfeld: „All Fields“ schließt laut Nutzer den Volltext ein, weil AISeL
+  kein gemeinsames Feld für Titel, Abstract und Schlagwörter anbietet. Die
+  Suche ist damit breiter als in den übrigen Datenbanken; Treffer, die einen
+  Begriff nur im Volltext nennen, sind möglich und beim Sichten von Titel und
+  Abstract auszusortieren. Nicht an der AISeL-Hilfe geprüft.
+- Angabe des Nutzers, nicht geprüft: Feldpräfixe wie `title:(…)` in einer
+  Suchzeile führten zu null Treffern oder zu einer zu langen Adresse.
+- Wie die Oberfläche ein OR innerhalb einer Suchzeile auswertet, ist nicht an
+  der Hilfe geprüft (wie bei arXiv, Abschnitt 7.4).
+- Die Treffer sind nicht aufgelistet.
+
+### 7.10 Stand der Trefferzählung über alle Datenbanken
+
+Stand 02.12.2026 (PC). Alle sieben Datenbanken der Hauptsuche sind gezählt
+(Übersicht in Abschnitt 3.0a). Die Zahlen sind nicht addierbar: Dieselbe
+Arbeit kann in mehreren Datenbanken vorkommen, und die durchsuchten Felder
+unterscheiden sich.
+
+| Datenbank | Durchsuchte Felder |
+|---|---|
+| DBLP | bibliografische Angaben, keine Abstracts |
+| arXiv | All fields |
+| IEEE Xplore | All Metadata |
+| ACM Digital Library | Titel und Abstract, nur Full-Text Collection |
+| Web of Science | Topic (Titel, Abstract, Author Keywords, Keywords Plus), Core Collection |
+| EBSCOhost | Titel, Abstract, Schlagwörter, nur Business Source Complete |
+| AISeL | All Fields, laut Nutzer einschließlich Volltext |
+
+Vor dem Sichten zu klären: der Umgang mit den großen Treffermengen von H3
+in IEEE Xplore (2 732) und Web of Science (1 374), die Rolle von Block D und
+ob die Suchfelder angeglichen werden. Im Wortlaut dokumentiert ist je
+Datenbank nur die Eingabe für H1 ohne Block D, für DBLP alle Teilsuchen.
 
 ## 8. Rückwärts- und Vorwärtssuche
 
