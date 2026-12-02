@@ -99,19 +99,13 @@ Zahl mit Block D in Klammern.
 
 \section{Zeitraum}
 
-\begin{tabelle}
-\begin{tabularx}{\textwidth}{@{}llL@{}}
-\toprule
-Suche & Zeitraum & Begründung \\
-\midrule
-H1, H2 & 2021 bis Abfragedatum & Der Begriff \glqq prior-data fitted\grqq{}
-geht auf den PFN-Preprint vom Dezember 2021 zurück; der erste TabPFN-Preprint
-folgte 2022. \\
-H3 & 2016 bis Abfragedatum & 2016 ist XGBoost erschienen, die früheste der in
-Block B genannten Bibliotheken. \\
-\bottomrule
-\end{tabularx}
-\end{tabelle}
+\begin{itemize}
+  \item H1 und H2: 2021 bis zum Abfragedatum. Der Begriff
+  \glqq prior-data fitted\grqq{} geht auf den PFN-Preprint vom Dezember 2021
+  zurück; der erste TabPFN-Preprint folgte 2022.
+  \item H3: 2016 bis zum Abfragedatum. 2016 ist XGBoost erschienen, die
+  früheste der in Block B genannten Bibliotheken.
+\end{itemize}
 
 Ältere Grundlagenarbeiten ergänze ich gezielt und dokumentiere sie getrennt
 von der Datenbanksuche.
@@ -158,118 +152,40 @@ die durchsuchten Felder unterscheiden, und nicht addierbar, weil dieselbe
 Arbeit in mehreren Datenbanken vorkommen kann. Die Treffer sind gezählt, aber
 noch nicht gesichtet.
 
-\clearpage
 \section{Umsetzung in den Datenbanken}
 
 In IEEE Xplore, ACM Digital Library, Web of Science und EBSCO habe ich die
 Suchstrings mit Klammern, AND, OR und Phrasen unverändert eingegeben und nur
 die Feldangabe angepasst. In arXiv und AISeL steht jeder Block in einer
-eigenen Suchzeile, die Zeilen sind mit AND verknüpft. In DBLP musste ich die
-Suchen zerlegen (siehe Anhang).
-
-\begin{tabelle}
-\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{2.7cm}>{\raggedright}p{5.3cm}L@{}}
-\toprule
-Datenbank & Suchmodus und Felder & Zeitraum und Besonderheiten \\
-\midrule
-arXiv & Erweiterte Suche, \glqq All fields\grqq &
-Datumsbereich 2021 bzw. 2016 bis Ende 2026 \\
-IEEE Xplore & Command Search, \glqq All Metadata\grqq{} vor jedem Begriff &
-Jahresfilter \\
-ACM Digital Library & Feldpräfixe \code{Title:} und \code{Abstract:} &
-Publikationsdatum; nur die voreingestellte \glqq ACM Full-Text
-Collection\grqq, ohne \glqq ACM Guide to Computing Literature\grqq \\
-Web of Science & Core Collection, \code{TS=} (Titel, Abstract,
-Schlagwörter) & Publikationsjahre \\
-EBSCO & EBSCOhost, Business Source Complete; Titel (TI), Abstract (AB),
-Schlagwörter (KW) & Publikationsdatum; ohne Volltextfilter und ohne Filter
-auf begutachtete Arbeiten \\
-AISeL & Advanced Search, \glqq All Fields\grqq &
-Datumsbereich; ohne Filter auf begutachtete Arbeiten. \glqq All
-Fields\grqq{} schließt den Volltext ein und ist breiter als die Felder der
-anderen Datenbanken \\
-DBLP & Einfache Suche, bibliografische Angaben &
-Jahre an den Ergebnislisten geprüft; Suchen in Teilsuchen zerlegt \\
-\bottomrule
-\end{tabularx}
-\end{tabelle}
-
-\appendix
-\section*{Anhang: Umsetzung der Suchen in DBLP}
-
-DBLP kennt keine Phrasensuche und keine Operatoren AND und OR. Ein
-Leerzeichen bedeutet AND, ein senkrechter Strich bedeutet OR zwischen
-einzelnen Wörtern, gesucht wird nach Wortanfängen, und ein angehängtes
-Dollarzeichen erzwingt das exakte Wort. Ein Block mit mehrteiligen Begriffen
-lässt sich deshalb nicht in eine einzige Eingabe schreiben. Ich habe die
-Blöcke A und B auf Teilsuchen verteilt und an jede Teilsuche den ganzen
-Block C angehängt.
-
-\begin{tabelle}
-\begin{tabularx}{\textwidth}{@{}lL@{}}
-\toprule
-Baustein & Eingabe in DBLP \\
-\midrule
-Block C, unten als [C] abgekürzt &
-\code{missing|incomplete|imputation|MCAR\$|MAR\$|MNAR\$} \\
-Mit Block D zusätzlich angehängt &
-\code{|noisy|noise|outlier|corruption} \\
-\bottomrule
-\end{tabularx}
-\end{tabelle}
-
-\begin{tabelle}
-\begin{tabularx}{\textwidth}{@{}llLrr@{}}
-\toprule
-Nr. & Eingabe in DBLP & Deckt aus dem Block ab & ohne D & mit D \\
-\midrule
-T1 & \code{TabPFN [C]} & TabPFN & 0 & 1 \\
-T2 & \code{tabular foundation [C]} & tabular foundation model(s) & 0 & 2 \\
-T3 & \code{prior-data fitted [C]} & prior-data fitted & 0 & 1 \\
-\addlinespace
- & \textbf{H2} = T1 + T2 + T3 & & \textbf{0} & \textbf{4} \\
-\midrule
-T4 & \code{GBDT|LightGBM|XGBoost|CatBoost [C]} & GBDT, LightGBM, XGBoost,
-CatBoost & 14 & 23 \\
-T5 & \code{gradient boosting|boosted [C]} & gradient boosting, gradient
-boosted trees & 5 & 14 \\
- & Treffer von 2015, außerhalb des Zeitraums & & $-1$ & $-1$ \\
- & Treffer, der in T4 und T5 vorkommt & & 0 & $-1$ \\
-\addlinespace
- & \textbf{H3} = T4 + T5 mit Abzügen & & \textbf{18} & \textbf{35} \\
-\bottomrule
-\end{tabularx}
-\end{tabelle}
-
-\subsection*{Warum die Aufteilung die Suchen abdeckt}
+eigenen Suchzeile, die Zeilen sind mit AND verknüpft. Den Zeitraum habe ich
+jeweils über den Datums- oder Jahresfilter der Datenbank gesetzt.
 
 \begin{itemize}
-  \item Jeder Begriff aus Block A steht in genau einer der Teilsuchen T1 bis
-  T3, jeder Begriff aus Block B in T4 oder T5. Jede Teilsuche enthält den
-  ganzen Block C. Zusammengenommen finden T1 bis T3 deshalb alles, was
-  A AND C findet, und T4 und T5 alles, was B AND C findet.
-  \item H1 habe ich nicht eigens abgefragt. Ein Treffer von H1 muss Begriffe
-  aus A, B und C enthalten und wäre damit auch ein Treffer von H2. H2 hat
-  ohne Block D keinen Treffer, also auch H1 nicht. Mit Block D enthält
-  keiner der vier Treffer von H2 einen Begriff aus Block B.
-  \item Das Wort \code{missing} deckt als Wortanfang missing values, missing
-  data, missingness und die ausgeschriebenen Fehlmechanismen ab,
-  \code{incomplete} deckt incomplete data ab.
+  \item \textbf{ACM Digital Library:} Titel und Abstract, in der
+  voreingestellten \glqq ACM Full-Text Collection\grqq.
+  \item \textbf{Web of Science:} Core Collection, Feld \code{TS=} (Titel,
+  Abstract, Schlagwörter).
+  \item \textbf{EBSCO:} EBSCOhost, Datenbank Business Source Complete; Titel,
+  Abstract und Schlagwörter.
+  \item \textbf{AISeL:} \glqq All Fields\grqq{} schließt den Volltext ein und
+  ist damit breiter als die Felder der anderen Datenbanken.
 \end{itemize}
 
-\subsection*{Grenzen der Umsetzung in DBLP}
+\textbf{DBLP} kennt keine Phrasensuche: Ein Leerzeichen bedeutet AND, ein
+senkrechter Strich OR zwischen einzelnen Wörtern. Mehrteilige Begriffe lassen
+sich deshalb nicht mit OR in eine Eingabe schreiben. Ich habe die Begriffe
+aus Block A auf drei und die aus Block B auf zwei Teilsuchen verteilt und an
+jede Teilsuche den ganzen Block C angehängt, zum Beispiel:
 
-\begin{itemize}
-  \item DBLP durchsucht nur bibliografische Angaben, keine Abstracts. Die
-  Trefferzahlen sind deshalb klein.
-  \item Aus Phrasen werden einzelne Wörter, die an beliebiger Stelle stehen
-  können. Die Teilsuchen sind eine Annäherung an die Suchstrings.
-  \item \code{imputation} findet keine anderen Wortformen wie imputed.
-  \glqq data quality\grqq{} aus Block D habe ich in DBLP nicht abgefragt.
-  \item Einen Jahresfilter habe ich nicht gesetzt, sondern die Jahre an den
-  Ergebnislisten geprüft.
-  \item Die vier Treffer von H2 mit Block D kommen alle nur über Block D, bei
-  H3 sind es 17 der 35.
-\end{itemize}
+\code{tabular foundation missing|incomplete|imputation|MCAR\$|MAR\$|MNAR\$}
+
+Weil jeder Begriff aus A und B in genau einer Teilsuche steht und jede
+Teilsuche den ganzen Block C enthält, decken die Teilsuchen zusammen H2 und
+H3 ab. Die Treffer habe ich addiert und Mehrfachtreffer sowie einen Treffer
+von 2015 abgezogen. H1 habe ich aus H2 abgeleitet, weil jeder Treffer von H1
+auch ein Treffer von H2 sein muss. DBLP durchsucht nur bibliografische
+Angaben, keine Abstracts; die Teilsuchen sind eine Annäherung an die
+Suchstrings.
+
 
 \end{document}
