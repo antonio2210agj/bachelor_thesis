@@ -91,6 +91,8 @@ Mit dem Betreuer zu klären:
   und 35). arXiv ist am 02.12.2026 gezählt (Abschnitt 7.4: H1 5, H2 36, H3
   174; mit Block D 8, 69 und 462; Eingabe mit OR innerhalb einer Suchzeile
   nicht an der arXiv-Hilfe geprüft, Gegenprobe mit bekannten Arbeiten offen).
+  IEEE Xplore ist am 02.12.2026 gezählt (Abschnitt 7.5: H1 8, H2 10, H3
+  2 732; mit Block D 15, 24 und 6 696; Umgang mit der Menge bei H3 offen).
   Die übrigen Datenbanken stehen aus, gesichtet ist noch nichts. Der
   Zotero-Ordner zu DBLP bleibt laut Nutzer als Rohdatenablage bestehen; die
   dort zunächst fehlenden acht Treffer hat er nachgetragen (37 Einträge, ein

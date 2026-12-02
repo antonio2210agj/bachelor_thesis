@@ -284,7 +284,7 @@ festhalten. Nulltreffer ebenfalls eintragen.
 |---|---|---|---|---|---|---|---|---|
 | DBLP | 01.12.2026 | bibliografische Angaben | 0 | 0 | 0 | 4 | 18 | 35 |
 | arXiv | 02.12.2026 | All fields | 5 | 8 | 36 | 69 | 174 | 462 |
-| IEEE Xplore | | | | | | | | |
+| IEEE Xplore | 02.12.2026 | All Metadata | 8 | 15 | 10 | 24 | 2 732 | 6 696 |
 | ACM Digital Library | | | | | | | | |
 | Web of Science | | | | | | | | |
 | EBSCO | | | | | | | | |
@@ -1086,6 +1086,51 @@ Offen:
 - Bekannte Arbeiten, die nicht auf arXiv liegen (etwa Zaimoğlu, IEEE IDAP
   2026), kann diese Suche nicht finden. H1 findet zudem nur Arbeiten, die
   Begriffe aus allen drei Blöcken in den durchsuchten Feldern nennen.
+
+### 7.5 Hauptsuche: Trefferzählung in IEEE Xplore
+
+Stand 02.12.2026 (PC). Suche und Zählung durch den Nutzer in IEEE Xplore
+(Command Search) am 02.12.2026; Eingaben, Einstellungen und Zahlen nach
+seiner Angabe, ohne Bildschirmfotos. Es wurde nur gezählt, nicht gesichtet.
+
+Einstellungen laut Nutzer: Feld „All Metadata“ vor jedem einzelnen
+Suchbegriff; Klammern, AND, OR und Phrasen in Anführungszeichen wie in
+Abschnitt 3.0a; Zeitraum über den Jahresfilter der Seitenleiste, 2021 bis
+2026 für H1 und H2 und 2016 bis 2026 für H3. Der Nutzer beschreibt „All
+Metadata“ als Titel, Abstract und Keywords ohne Volltext; das ist nicht an
+der IEEE-Hilfe geprüft.
+
+Mitgeteilte Eingabe für H1 ohne Block D:
+
+```text
+("All Metadata":"TabPFN" OR "All Metadata":"tabular foundation model" OR "All Metadata":"tabular foundation models" OR "All Metadata":"prior-data fitted")
+AND ("All Metadata":"gradient boosting" OR "All Metadata":"gradient boosted trees" OR "All Metadata":"gradient-boosted trees" OR "All Metadata":"GBDT" OR "All Metadata":"LightGBM" OR "All Metadata":"XGBoost" OR "All Metadata":"CatBoost")
+AND ("All Metadata":"missing values" OR "All Metadata":"missing data" OR "All Metadata":"missingness" OR "All Metadata":"incomplete data" OR "All Metadata":"imputation" OR "All Metadata":"MCAR" OR "All Metadata":"MAR" OR "All Metadata":"MNAR" OR "All Metadata":"missing completely at random" OR "All Metadata":"missing at random" OR "All Metadata":"missing not at random")
+```
+
+Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
+mitgeteilt; laut Nutzer wurden die Blöcke unverändert übernommen.
+
+| Suche | Zeitraum | Treffer ohne D | Treffer mit D |
+|---|---|---|---|
+| H1 | 2021 bis 2026 | 8 | 15 |
+| H2 | 2021 bis 2026 | 10 | 24 |
+| H3 | 2016 bis 2026 | 2 732 | 6 696 |
+
+Plausibilität: H1 liegt wie erwartet nicht über H2 (8 und 10, mit D 15 und
+24). H3 liegt über der Ergänzungssuche E2 der Vorrecherche (laut Nutzer
+2 525 Treffer mit weniger Begriffen und ohne dokumentierten Jahresfilter).
+
+Offen:
+
+- H3 ist mit 2 732 beziehungsweise 6 696 Treffern nicht sichtbar. Der Nutzer
+  schlägt vor, H3 bei Bedarf auf „Document Title“ und „Abstract“
+  einzugrenzen; das wird den Betreuer gefragt und ist nicht entschieden.
+- Wirkung des Kürzels `"MAR"`: Es kann in den Metadaten in anderer Bedeutung
+  vorkommen. Probe: H3 ohne `"All Metadata":"MAR"` zählen und vergleichen.
+- Gegenprobe mit einer bekannten Arbeit: Zaimoğlu (IEEE IDAP 2026) müsste
+  unter den 10 Treffern von H2 sein.
+- Die Treffer sind nicht aufgelistet.
 
 ## 8. Rückwärts- und Vorwärtssuche
 
