@@ -1343,6 +1343,36 @@ Die Eingaben aller Suchen stehen im Wortlaut in
 Abschnitt 7.3. Sie sind vom Nutzer zusammengestellt und nicht aus dem
 Suchverlauf der Datenbanken kopiert.
 
+**Vorgaben des Lehrstuhls zu Suchfeldern (geprüft am 02.12.2026 am PDF
+„Forschungsmethoden der Wirtschaftsinformatik“ in `Methodik/`, Poss und
+Kern).** Eine Vorgabe, ob im Volltext zu suchen ist, enthalten die Folien
+nicht. Sie enthalten:
+
+- Folie 14: „Suchfelder festlegen“ ist ein eigener Schritt des Vorgehens.
+  Jede Einschränkung des Suchraums (Quellen, Jahrgänge, Sprache) und jeder
+  Ausschluss ist eine methodische Entscheidung und wird mit Anzahl und Grund
+  dokumentiert.
+- Folie 16: „TI/AB/KW“ als Feldsuche in Titel, Abstract und Keywords; die
+  Syntax ist je Datenbank anzupassen. Der Beispielsuchterm ist mit „Felder:
+  Titel, Abstract, Keywords – Zeitraum: 2010–2026 – Sprache: Englisch,
+  Deutsch“ dokumentiert. Dokumentiert wird der finale Term mit dem Hinweis,
+  dass er iterativ entwickelt wurde.
+- Folie 19: Das Beispiel eines Such-Logs hat die Spalten Datum, Datenbank,
+  Suchterm (gekürzt), Felder, Treffer und Übernommen. Die Felder
+  unterscheiden sich dort je Datenbank: Scopus „TI/AB/KW“, AISeL „Volltext“,
+  IEEE Xplore „TI/AB“. Dokumentiert wird die methodische Entscheidung
+  (Suchterm, Felder, Datum, Trefferzahl, Auswahl), nicht die
+  werkzeugtechnische Umsetzung; die vollständige Tabelle gehört in den
+  Anhang.
+
+Folgerungen für die eigene Suche: Die Suche in Titel, Abstract und
+Schlagwörtern entspricht dem Beispiel der Folien. Unterschiedliche Felder je
+Datenbank und eine Volltextsuche in AISeL kommen im Beispiel der Folien
+selbst vor. In der Unterlage für den Betreuer fehlt bisher die Angabe der
+Sprache. Berichtigung: AISeL bietet laut Nutzer mehrere Suchfelder, aber kein
+gemeinsames Feld für Titel, Abstract und Schlagwörter; die frühere
+Formulierung, es gebe nur „All Fields“, war falsch.
+
 ## 8. Rückwärts- und Vorwärtssuche
 
 | Datum | Ausgangsarbeit | Richtung | Geprüft | Neue Kandidaten |
