@@ -142,19 +142,76 @@ AISeL & \offen{Datum} & \offen{Felder} & \offen{n} (\offen{n}) & \offen{n} (\off
 \hline
 \end{tabular}
 
-\textbf{Abweichungen in DBLP:} DBLP durchsucht nur bibliografische Angaben,
-keine Abstracts, und erlaubt keine Phrasensuche. Ich habe die Suchen deshalb
-in angenäherte Teilsuchen zerlegt (Leerzeichen als AND, senkrechter Strich
-als OR). Mehrfachtreffer zwischen den Teilsuchen und einen Treffer von 2015
-habe ich abgezogen; einen Jahresfilter habe ich nicht gesetzt, sondern die
-Jahre an den Ergebnislisten geprüft. H1 habe ich nicht eigens abgefragt,
-sondern aus den Treffern von H2 abgeleitet. \glqq data quality\grqq{} aus
-Block D habe ich in DBLP nicht abgefragt. Die vier Treffer von H2 mit Block D
-kommen alle nur über Block D, bei H3 sind es 17 der 35.
-
 \offen{Abweichungen der übrigen Datenbanken ergänzen, zum Beispiel eine
 Begrenzung von H3 auf Titel, Abstract und Schlagwörter oder eine Datenbank
 ohne Zugang.}
 
+\subsection*{DBLP: Umsetzung der Suchen}
+
+DBLP kennt keine Phrasensuche und keine Operatoren AND und OR. Ein
+Leerzeichen bedeutet AND, ein senkrechter Strich bedeutet OR zwischen
+einzelnen Wörtern, gesucht wird nach Wortanfängen, und ein angehängtes
+Dollarzeichen erzwingt das exakte Wort. Ein Block mit mehrteiligen Begriffen
+lässt sich deshalb nicht in eine einzige Eingabe schreiben. Ich habe die
+Blöcke A und B auf Teilsuchen verteilt und an jede Teilsuche den ganzen
+Block C angehängt.
+
+Block C in DBLP, in der Tabelle als [C] abgekürzt:
+\begin{verbatim}
+missing|incomplete|imputation|MCAR$|MAR$|MNAR$
+\end{verbatim}
+
+Mit Block D wird daran angehängt:
+\begin{verbatim}
+|noisy|noise|outlier|corruption
+\end{verbatim}
+
+\begin{tabular}{@{}llp{4.8cm}rr@{}}
+\hline
+Nr. & Eingabe in DBLP & Deckt aus dem Block ab & ohne D & mit D \\
+\hline
+T1 & \verb+TabPFN [C]+ & TabPFN & 0 & 1 \\
+T2 & \verb+tabular foundation [C]+ & tabular foundation model(s) & 0 & 2 \\
+T3 & \verb+prior-data fitted [C]+ & prior-data fitted & 0 & 1 \\
+\hline
+ & \textbf{H2} = T1 + T2 + T3 & & \textbf{0} & \textbf{4} \\
+\hline
+T4 & \verb+GBDT|LightGBM|XGBoost|CatBoost [C]+ & GBDT, LightGBM, XGBoost, CatBoost & 14 & 23 \\
+T5 & \verb+gradient boosting|boosted [C]+ & gradient boosting, gradient boosted trees & 5 & 14 \\
+ & Treffer von 2015, außerhalb des Zeitraums & & $-1$ & $-1$ \\
+ & Treffer, der in T4 und T5 vorkommt & & 0 & $-1$ \\
+\hline
+ & \textbf{H3} = T4 + T5 mit Abzügen & & \textbf{18} & \textbf{35} \\
+\hline
+\end{tabular}
+
+\textbf{Warum die Aufteilung die Suchen abdeckt:}
+\begin{itemize}
+  \item Jeder Begriff aus Block A steht in genau einer der Teilsuchen T1 bis
+  T3, jeder Begriff aus Block B in T4 oder T5. Jede Teilsuche enthält den
+  ganzen Block C. Zusammengenommen finden T1 bis T3 deshalb alles, was
+  A AND C findet, und T4 und T5 alles, was B AND C findet.
+  \item H1 habe ich nicht eigens abgefragt. Ein Treffer von H1 muss Begriffe
+  aus A, B und C enthalten und wäre damit auch ein Treffer von H2. H2 hat
+  ohne Block D keinen Treffer, also auch H1 nicht. Mit Block D enthält
+  keiner der vier Treffer von H2 einen Begriff aus Block B.
+  \item Das Wort \verb+missing+ deckt als Wortanfang missing values, missing
+  data, missingness und die ausgeschriebenen Fehlmechanismen ab,
+  \verb+incomplete+ deckt incomplete data ab.
+\end{itemize}
+
+\textbf{Grenzen der Umsetzung in DBLP:}
+\begin{itemize}
+  \item DBLP durchsucht nur bibliografische Angaben, keine Abstracts. Die
+  Trefferzahlen sind deshalb klein.
+  \item Aus Phrasen werden einzelne Wörter, die an beliebiger Stelle stehen
+  können. Die Teilsuchen sind eine Annäherung an die Suchstrings.
+  \item \verb+imputation+ findet keine anderen Wortformen wie imputed.
+  \glqq data quality\grqq{} aus Block D habe ich in DBLP nicht abgefragt.
+  \item Einen Jahresfilter habe ich nicht gesetzt, sondern die Jahre an den
+  Ergebnislisten geprüft.
+  \item Die vier Treffer von H2 mit Block D kommen alle nur über Block D, bei
+  H3 sind es 17 der 35.
+\end{itemize}
 
 \end{document}
