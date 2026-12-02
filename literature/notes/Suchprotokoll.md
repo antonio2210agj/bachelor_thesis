@@ -283,7 +283,7 @@ festhalten. Nulltreffer ebenfalls eintragen.
 | Datenbank | Abfragedatum | Suchfelder | H1 | H1 mit D | H2 | H2 mit D | H3 | H3 mit D |
 |---|---|---|---|---|---|---|---|---|
 | DBLP | 01.12.2026 | bibliografische Angaben | 0 | 0 | 0 | 4 | 18 | 35 |
-| arXiv | | | | | | | | |
+| arXiv | 02.12.2026 | All fields | 5 | 8 | 36 | 69 | 174 | 462 |
 | IEEE Xplore | | | | | | | | |
 | ACM Digital Library | | | | | | | | |
 | Web of Science | | | | | | | | |
@@ -1029,6 +1029,63 @@ Eintrag `paper-136.pdf` ist laut Nutzer der Birdcall-Beitrag; Titel, Autoren
 und Jahr sind dort noch nicht eingetragen. 37 entspricht den 39
 DBLP-Datensätzen im Zeitraum (4 aus H2 mit D, 35 aus H3 mit D) abzüglich der
 zwei Paare, die in Zotero je ein Eintrag sind.
+
+### 7.4 Hauptsuche: Trefferzählung in arXiv
+
+Stand 02.12.2026 (PC). Suche und Zählung durch den Nutzer in der erweiterten
+Suche (`arxiv.org/search/advanced`) am 02.12.2026; Eingaben, Einstellungen
+und Zahlen nach seiner Angabe, ohne Bildschirmfotos. Es wurde nur gezählt,
+nicht nach den Kriterien aus Abschnitt 5 gesichtet.
+
+Einstellungen laut Nutzer: Suchfeld „All fields“ in jeder Zeile,
+Cross-Listings eingeschlossen, Zeitraum als Datumsbereich 2021-01-01 bis
+2026-12-31 für H1 und H2 und 2016-01-01 bis 2026-12-31 für H3. Nicht
+angegeben sind die Datumsart (Einreichung oder Ankündigung), der Umgang mit
+älteren Versionen und die Sortierung.
+
+Eingabe laut Nutzer: Jeder Block steht vollständig in einer eigenen
+Suchzeile, mit Anführungszeichen um die Phrasen und OR zwischen den
+Begriffen; die Zeilen sind mit AND verknüpft. Die Blöcke A, B und C
+entsprechen wörtlich Abschnitt 3.0a. Für die Suchen mit Block D steht in der
+Zeile von Block C zusätzlich
+`OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"`.
+
+| Suche | Zeilen | Zeitraum | Treffer ohne D | Treffer mit D |
+|---|---|---|---|---|
+| H1 | A, AND B, AND C | 2021 bis 2026 | 5 | 8 |
+| H2 | A, AND C | 2021 bis 2026 | 36 | 69 |
+| H3 | B, AND C | 2016 bis 2026 | 174 | 462 |
+
+Die 5 Treffer von H1 ohne D nach Angabe des Nutzers (Titel und Nummern nicht
+an arXiv geprüft): 2611.23779 (TabBioMed: A Large-Scale Benchmark for
+Biomedical Tabular Learning), 2605.12852 (Multitask Multimodal Fusion with
+Tabular Foundation Models for Peak and Durability Prediction of Pertussis
+Booster Response), 2605.06290 (Data Language Models: A New Foundation Model
+Class for Tabular Data), 2603.21033 (TabPFN Extensions for Interpretable
+Geotechnical Modelling), 2407.05593 (Unmasking Trees for Tabular Data). Die
+drei zusätzlichen Treffer von H1 mit D sind nicht angegeben.
+
+Plausibilitätsprüfung gegen die Vorrecherche vom 25.11.2026 (Abschnitt 7,
+alle Jahre): Die neuen Suchen sind breiter und müssen mindestens so viele
+Treffer haben. Das trifft zu: H2 mit 36 gegenüber 10 (`TabPFN` AND
+`imputation`), 7 (`TabPFN` AND `"missing values"`) und 3; H3 mit 174
+gegenüber 34 (`"gradient boosting"` AND `"missing values"`); H1 mit 5
+gegenüber 0. Das stützt die Eingabe, belegt sie aber nicht.
+
+Offen:
+
+- Dass arXiv ein OR innerhalb einer Suchzeile als Verknüpfung auswertet, ist
+  an der arXiv-Hilfe nicht geprüft. Die Seite der erweiterten Suche nennt nur
+  Zeilen mit Operator, Phrasen in Anführungszeichen und Platzhalter. Die
+  Angabe „keine Abweichungen“ des Nutzers ist damit nicht belegt.
+- Gegenprobe mit bekannten Arbeiten steht aus: In H2 müssten 2506.00813
+  (Luo et al., TIME) und 2207.01848 (TabPFN) enthalten sein.
+- Die arXiv-Schnittstelle (`export.arxiv.org/api/query`) lieferte am
+  02.12.2026 vom PC aus nur „403 Forbidden“ und konnte nicht zur Gegenprüfung
+  genutzt werden.
+- Bekannte Arbeiten, die nicht auf arXiv liegen (etwa Zaimoğlu, IEEE IDAP
+  2026), kann diese Suche nicht finden. H1 findet zudem nur Arbeiten, die
+  Begriffe aus allen drei Blöcken in den durchsuchten Feldern nennen.
 
 ## 8. Rückwärts- und Vorwärtssuche
 

@@ -3,7 +3,7 @@
 Fortlaufend gepflegter Stand der Bachelorarbeit. Dauerhafte Arbeitsregeln stehen
 in [.github/copilot-instructions.md](.github/copilot-instructions.md).
 
-Zuletzt aktualisiert: 1. Dezember 2026 (PC). Erstfassung am Laptop aus dem
+Zuletzt aktualisiert: 2. Dezember 2026 (PC). Erstfassung am Laptop aus dem
 Inhalt des Repositorys erstellt; danach um den Stand aus dem PC-Chat ergänzt.
 
 ## Eckdaten
@@ -88,7 +88,10 @@ Mit dem Betreuer zu klären:
   [Suchprotokoll](literature/notes/Suchprotokoll.md), Abschnitte 3.0a und 4.
   DBLP ist am 01.12.2026 gezählt und an Bildschirmfotos der Ergebnisseiten
   geprüft (Suchprotokoll Abschnitt 7.3: H1 0, H2 0, H3 18; mit Block D 0, 4
-  und 35); die übrigen Datenbanken stehen aus, gesichtet ist noch nichts. Der
+  und 35). arXiv ist am 02.12.2026 gezählt (Abschnitt 7.4: H1 5, H2 36, H3
+  174; mit Block D 8, 69 und 462; Eingabe mit OR innerhalb einer Suchzeile
+  nicht an der arXiv-Hilfe geprüft, Gegenprobe mit bekannten Arbeiten offen).
+  Die übrigen Datenbanken stehen aus, gesichtet ist noch nichts. Der
   Zotero-Ordner zu DBLP bleibt laut Nutzer als Rohdatenablage bestehen; die
   dort zunächst fehlenden acht Treffer hat er nachgetragen (37 Einträge, ein
   Eintrag noch ohne bibliografische Angaben; Suchprotokoll, Abschnitt 7.3).
@@ -297,6 +300,7 @@ Der Lehrstuhl verlangt, die Nutzung von KI-Tools im Anhang anzugeben.
 | 30.11.2026 | GitHub Copilot in VS Code (Rechner nicht angegeben) | Suchbegriffe anhand von Titel und Abstract ausgewählter lokaler Ausgangsarbeiten mit Fundstellen abgeglichen und Entwürfe für die Rücksprache überarbeitet; keine Datenbanksuche durchgeführt |
 | 26.11.2026 | GitHub Copilot in VS Code (PC) | Gesprächsunterlage für den Betreuungstermin redaktionell in die Ich-Form überarbeitet; kein Kapiteltext erstellt. Die Änderung liegt nur in einem lokalen Git-Stash am PC |
 | 01.12.2026 | GitHub Copilot in VS Code (PC) | Rückmeldung des Betreuers zu den Suchstrings ausgewertet; überarbeitete Hauptsuche (Blöcke, Kombinationen, Zeitraum, graue Literatur, Datenbanken) als Vorschlag ins Suchprotokoll eingetragen und Antwortentwurf an den Betreuer formuliert, auch als `writing/Suchstrings.tex` mit Platzhaltern für Trefferzahlen und Abfragedaten. Früheste arXiv-Einträge zu den Begriffen aus Block A und das Einreichungsdatum von XGBoost über die arXiv-API geprüft; Regeln zu grauer Literatur an den Lehrstuhlfolien geprüft; DBLP-Syntax erläutert und die vom Nutzer durchgeführte DBLP-Trefferzählung dokumentiert. Entscheidungen, Suche und Zählung durch den Nutzer |
+| 02.12.2026 | GitHub Copilot in VS Code (PC) | DBLP-Zählung anhand von Bildschirmfotos der Ergebnisseiten nachgerechnet und mit dem Zotero-Ordner abgeglichen; DBLP-Umsetzung in `writing/Suchstrings.tex` als Tabelle dargestellt; Eingabe in die erweiterte arXiv-Suche erläutert und die vom Nutzer durchgeführte arXiv-Trefferzählung dokumentiert und gegen die Vorrecherche auf Plausibilität geprüft. Suche und Zählung durch den Nutzer |
 
 Frühere Nutzung (Recherche, Exposé, Pilotcode) bitte nachtragen.
 
