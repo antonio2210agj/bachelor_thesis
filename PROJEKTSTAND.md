@@ -95,7 +95,8 @@ Mit dem Betreuer zu klären:
   2 732; mit Block D 15, 24 und 6 696; Umgang mit der Menge bei H3 offen).
   Die ACM Digital Library ist am 02.12.2026 gezählt (Abschnitt 7.6: H1 0,
   H2 1, H3 60; mit Block D 0, 2 und 145; nur Titel und Abstract, nur
-  Full-Text Collection).
+  Full-Text Collection). Web of Science ist am 02.12.2026 gezählt (Abschnitt
+  7.7: H1 11, H2 22, H3 1 374; mit Block D 17, 47 und 3 759).
   Die übrigen Datenbanken stehen aus, gesichtet ist noch nichts. Der
   Zotero-Ordner zu DBLP bleibt laut Nutzer als Rohdatenablage bestehen; die
   dort zunächst fehlenden acht Treffer hat er nachgetragen (37 Einträge, ein

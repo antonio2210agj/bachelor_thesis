@@ -286,7 +286,7 @@ festhalten. Nulltreffer ebenfalls eintragen.
 | arXiv | 02.12.2026 | All fields | 5 | 8 | 36 | 69 | 174 | 462 |
 | IEEE Xplore | 02.12.2026 | All Metadata | 8 | 15 | 10 | 24 | 2 732 | 6 696 |
 | ACM Digital Library | 02.12.2026 | Titel und Abstract | 0 | 0 | 1 | 2 | 60 | 145 |
-| Web of Science | | | | | | | | |
+| Web of Science | 02.12.2026 | Topic (TS=), Core Collection | 11 | 17 | 22 | 47 | 1 374 | 3 759 |
 | EBSCO | | | | | | | | |
 | AISeL | | | | | | | | |
 
@@ -1183,6 +1183,50 @@ Abweichungen und offene Punkte:
 - Suchfelder im Vergleich: In IEEE Xplore wurde „All Metadata“ durchsucht,
   in ACM nur Titel und Abstract. Eine Wiederholung der IEEE-Suchen mit Titel
   und Abstract würde beide vergleichbar machen; sie ist nicht durchgeführt.
+- Die Treffer sind nicht aufgelistet.
+
+### 7.7 Hauptsuche: Trefferzählung in Web of Science
+
+Stand 02.12.2026 (PC). Suche und Zählung durch den Nutzer in Web of Science
+am 02.12.2026; Eingaben, Einstellungen und Zahlen nach seiner Angabe, ohne
+Bildschirmfotos. Es wurde nur gezählt, nicht gesichtet.
+
+Einstellungen laut Nutzer: Core Collection, alle Editionen; Feld `TS=`
+(Topic); Zeitraum über „Publication Years“, 2021 bis 2026 für H1 und H2 und
+2016 bis 2026 für H3. Klammern, AND, OR und Phrasen wie in Abschnitt 3.0a.
+
+Mitgeteilte Eingabe für H1 ohne Block D:
+
+```text
+TS=(("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")
+AND ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")
+AND ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+
+Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
+mitgeteilt.
+
+| Suche | Zeitraum | Treffer ohne D | Treffer mit D |
+|---|---|---|---|
+| H1 | 2021 bis 2026 | 11 | 17 |
+| H2 | 2021 bis 2026 | 22 | 47 |
+| H3 | 2016 bis 2026 | 1 374 | 3 759 |
+
+Plausibilität: H1 liegt wie erwartet nicht über H2 (11 und 22, mit D 17 und
+47).
+
+Abweichungen und offene Punkte:
+
+- Angaben des Nutzers, nicht an der Hilfe von Web of Science geprüft: `TS=`
+  durchsucht Titel, Abstract, Author Keywords und Keywords Plus, nicht den
+  Volltext; Anführungszeichen schalten die automatische Lemmatisierung ab.
+- Keywords Plus sind von der Datenbank erzeugte Schlagwörter. Treffer können
+  deshalb auch Arbeiten sein, die einen Suchbegriff weder im Titel noch im
+  Abstract nennen.
+- H3 ist mit 1 374 beziehungsweise 3 759 Treffern nicht sichtbar; der Umgang
+  damit ist wie bei IEEE Xplore offen.
+- Der Zugang des Nutzers zu Web of Science ist damit belegt; über welchen
+  Weg (Campusnetz, VPN), ist nicht angegeben.
 - Die Treffer sind nicht aufgelistet.
 
 ## 8. Rückwärts- und Vorwärtssuche
