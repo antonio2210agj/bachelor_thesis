@@ -96,7 +96,9 @@ Mit dem Betreuer zu klären:
   Die ACM Digital Library ist am 02.12.2026 gezählt (Abschnitt 7.6: H1 0,
   H2 1, H3 60; mit Block D 0, 2 und 145; nur Titel und Abstract, nur
   Full-Text Collection). Web of Science ist am 02.12.2026 gezählt (Abschnitt
-  7.7: H1 11, H2 22, H3 1 374; mit Block D 17, 47 und 3 759).
+  7.7: H1 11, H2 22, H3 1 374; mit Block D 17, 47 und 3 759). EBSCOhost
+  (nur Business Source Complete) ist am 02.12.2026 gezählt (Abschnitt 7.8:
+  H1 0, H2 0, H3 72; mit Block D 0, 0 und 230). AISeL steht noch aus.
   Die übrigen Datenbanken stehen aus, gesichtet ist noch nichts. Der
   Zotero-Ordner zu DBLP bleibt laut Nutzer als Rohdatenablage bestehen; die
   dort zunächst fehlenden acht Treffer hat er nachgetragen (37 Einträge, ein

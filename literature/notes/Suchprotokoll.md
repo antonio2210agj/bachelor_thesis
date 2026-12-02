@@ -287,7 +287,7 @@ festhalten. Nulltreffer ebenfalls eintragen.
 | IEEE Xplore | 02.12.2026 | All Metadata | 8 | 15 | 10 | 24 | 2 732 | 6 696 |
 | ACM Digital Library | 02.12.2026 | Titel und Abstract | 0 | 0 | 1 | 2 | 60 | 145 |
 | Web of Science | 02.12.2026 | Topic (TS=), Core Collection | 11 | 17 | 22 | 47 | 1 374 | 3 759 |
-| EBSCO | | | | | | | | |
+| EBSCO | 02.12.2026 | TI, AB, KW; Business Source Complete | 0 | 0 | 0 | 0 | 72 | 230 |
 | AISeL | | | | | | | | |
 
 **Einordnung der bisherigen Suchläufe.** Die Einzelsuchen vom 25.11.2026 in
@@ -1227,6 +1227,54 @@ Abweichungen und offene Punkte:
   damit ist wie bei IEEE Xplore offen.
 - Der Zugang des Nutzers zu Web of Science ist damit belegt; über welchen
   Weg (Campusnetz, VPN), ist nicht angegeben.
+- Die Treffer sind nicht aufgelistet.
+
+### 7.8 Hauptsuche: Trefferzählung in EBSCOhost
+
+Stand 02.12.2026 (PC). Suche und Zählung durch den Nutzer in EBSCOhost am
+02.12.2026; Eingaben, Einstellungen und Zahlen nach seiner Angabe, ohne
+Bildschirmfotos. Es wurde nur gezählt, nicht gesichtet.
+
+Einstellungen laut Nutzer: Einzeldatenbank Business Source Complete; Felder
+Titel (`TI`), Abstract (`AB`) und Schlagwörter (`KW`); Zeitraum über
+„Publication Date“, 01/2021 bis 12/2026 für H1 und H2 und 01/2016 bis
+12/2026 für H3; kein Volltextfilter, kein Filter auf begutachtete Arbeiten.
+
+Mitgeteilte Eingabe für H1 ohne Block D (jeder Block je einmal für `TI`,
+`AB` und `KW`, mit OR verbunden):
+
+```text
+(TI ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")
+ OR AB ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")
+ OR KW ("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted"))
+AND (TI ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")
+ OR AB ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")
+ OR KW ("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost"))
+AND (TI ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random")
+ OR AB ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random")
+ OR KW ("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+
+Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
+mitgeteilt.
+
+| Suche | Zeitraum | Treffer ohne D | Treffer mit D |
+|---|---|---|---|
+| H1 | 2021 bis 2026 | 0 | 0 |
+| H2 | 2021 bis 2026 | 0 | 0 |
+| H3 | 2016 bis 2026 | 72 | 230 |
+
+Abweichungen und offene Punkte:
+
+- EBSCOhost ist eine Plattform mit mehreren Datenbanken. Durchsucht wurde
+  nur Business Source Complete. Welche weiteren EBSCO-Datenbanken über die
+  Universität zugänglich sind, ist nicht geprüft.
+- Die Erklärung des Nutzers für die Nulltreffer bei H1 und H2 (Business
+  Source Complete als wirtschaftswissenschaftliche Fachdatenbank ohne
+  aktuelle Grundlagenarbeiten zu Tabular Foundation Models) ist eine
+  Deutung und nicht geprüft.
+- Die Bedeutung der Feldkürzel `TI`, `AB` und `KW` ist nicht an der
+  EBSCO-Hilfe geprüft.
 - Die Treffer sind nicht aufgelistet.
 
 ## 8. Rückwärts- und Vorwärtssuche
