@@ -144,29 +144,28 @@ addierbar, weil dieselbe Arbeit in mehreren Datenbanken vorkommen kann.
 
 \section{Umsetzung in den Datenbanken}
 
-In IEEE Xplore, ACM Digital Library, Web of Science und EBSCO habe ich die
-Suchstrings mit Klammern, AND, OR und Phrasen unverändert eingegeben und nur
-die Feldangabe angepasst. In arXiv und AISeL steht jeder Block in einer
-eigenen Suchzeile, die Zeilen sind mit AND verknüpft. Den Zeitraum habe ich
-jeweils über den Datums- oder Jahresfilter der Datenbank gesetzt. In der ACM
-Digital Library ist die voreingestellte \glqq ACM Full-Text Collection\grqq{}
-durchsucht, in Web of Science die Core Collection und in EBSCOhost die
-Datenbank Business Source Complete.
+\begin{itemize}
+  \item \textbf{Eingabe:} In IEEE Xplore, ACM Digital Library, Web of Science
+  und EBSCO habe ich die Suchstrings unverändert eingegeben und nur die
+  Feldangabe angepasst. In arXiv und AISeL steht jeder Block in einer eigenen
+  Suchzeile, die Zeilen sind mit AND verknüpft.
+  \item \textbf{Zeitraum:} Gesetzt über den Datums- oder Jahresfilter der
+  jeweiligen Datenbank.
+  \item \textbf{Sammlungen:} ACM Digital Library: voreingestellte \glqq ACM
+  Full-Text Collection\grqq. Web of Science: Core Collection. EBSCOhost:
+  Business Source Complete.
+  \item \textbf{DBLP:} DBLP kennt keine Phrasensuche. Ein Leerzeichen
+  bedeutet AND, ein senkrechter Strich OR zwischen einzelnen Wörtern. Ich
+  habe deshalb Block A auf drei und Block B auf zwei Teilsuchen verteilt und
+  an jede den ganzen Block C angehängt, zum Beispiel:
 
-\textbf{DBLP} kennt keine Phrasensuche: Ein Leerzeichen bedeutet AND, ein
-senkrechter Strich OR zwischen einzelnen Wörtern. Mehrteilige Begriffe lassen
-sich deshalb nicht mit OR in eine Eingabe schreiben. Ich habe die Begriffe
-aus Block A auf drei und die aus Block B auf zwei Teilsuchen verteilt und an
-jede Teilsuche den ganzen Block C angehängt, zum Beispiel:
+  \code{tabular foundation missing|incomplete|imputation|MCAR\$|MAR\$|MNAR\$}
 
-\code{tabular foundation missing|incomplete|imputation|MCAR\$|MAR\$|MNAR\$}
-
-Weil jeder Begriff aus A und B in genau einer Teilsuche steht und jede
-Teilsuche den ganzen Block C enthält, decken die Teilsuchen zusammen H2 und
-H3 ab. Die Treffer habe ich addiert und Mehrfachtreffer sowie einen Treffer
-von 2015 abgezogen. H1 habe ich aus H2 abgeleitet, weil jeder Treffer von H1
-auch ein Treffer von H2 sein muss. Die Teilsuchen sind eine Annäherung an
-die Suchstrings.
+  Zusammen decken die Teilsuchen H2 und H3 ab. Mehrfachtreffer und einen
+  Treffer von 2015 habe ich abgezogen. H1 habe ich aus H2 abgeleitet, weil
+  jeder Treffer von H1 auch ein Treffer von H2 sein muss. Die Teilsuchen sind
+  eine Annäherung an die Suchstrings.
+\end{itemize}
 
 
 \end{document}
