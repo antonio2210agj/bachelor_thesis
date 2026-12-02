@@ -285,7 +285,7 @@ festhalten. Nulltreffer ebenfalls eintragen.
 | DBLP | 01.12.2026 | bibliografische Angaben | 0 | 0 | 0 | 4 | 18 | 35 |
 | arXiv | 02.12.2026 | All fields | 5 | 8 | 36 | 69 | 174 | 462 |
 | IEEE Xplore | 02.12.2026 | All Metadata | 8 | 15 | 10 | 24 | 2 732 | 6 696 |
-| ACM Digital Library | | | | | | | | |
+| ACM Digital Library | 02.12.2026 | Titel und Abstract | 0 | 0 | 1 | 2 | 60 | 145 |
 | Web of Science | | | | | | | | |
 | EBSCO | | | | | | | | |
 | AISeL | | | | | | | | |
@@ -1130,6 +1130,55 @@ Offen:
   vorkommen. Probe: H3 ohne `"All Metadata":"MAR"` zählen und vergleichen.
 - Gegenprobe mit einer bekannten Arbeit: Zaimoğlu (IEEE IDAP 2026) müsste
   unter den 10 Treffern von H2 sein.
+- Die Treffer sind nicht aufgelistet.
+
+### 7.6 Hauptsuche: Trefferzählung in der ACM Digital Library
+
+Stand 02.12.2026 (PC). Suche und Zählung durch den Nutzer in `dl.acm.org` am
+02.12.2026; Eingaben, Einstellungen und Zahlen nach seiner Angabe, ohne
+Bildschirmfotos. Es wurde nur gezählt, nicht gesichtet.
+
+Einstellungen laut Nutzer: Sammlung „The ACM Full-Text Collection“, nicht
+der „ACM Guide to Computing Literature“; Suche über die Feldpräfixe `Title:`
+und `Abstract:`; Zeitraum über „Publication Date – Custom Range“, Januar
+2021 bis Dezember 2026 für H1 und H2 und Januar 2016 bis Dezember 2026 für
+H3. Klammern, AND, OR und Phrasen wurden laut Nutzer wie in Abschnitt 3.0a
+verwendet. Seine Angaben, ACM suche standardmäßig im Volltext und
+unterstütze die Operatoren unverändert, sind nicht an der ACM-Hilfe geprüft.
+
+Mitgeteilte Eingabe für H1 ohne Block D (jeder Block einmal für `Title:` und
+einmal für `Abstract:`, mit OR verbunden):
+
+```text
+(Title:("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted")
+ OR Abstract:("TabPFN" OR "tabular foundation model" OR "tabular foundation models" OR "prior-data fitted"))
+AND (Title:("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")
+ OR Abstract:("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees" OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost"))
+AND (Title:("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random")
+ OR Abstract:("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
+```
+
+Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
+mitgeteilt.
+
+| Suche | Zeitraum | Treffer ohne D | Treffer mit D |
+|---|---|---|---|
+| H1 | 2021 bis 2026 | 0 | 0 |
+| H2 | 2021 bis 2026 | 1 | 2 |
+| H3 | 2016 bis 2026 | 60 | 145 |
+
+Die Zahl für H2 war zunächst uneindeutig mitgeteilt; der Nutzer hat am
+02.12.2026 auf Nachfrage 1 ohne und 2 mit Block D bestätigt.
+
+Abweichungen und offene Punkte:
+
+- Suchfelder: Titel und Abstract, ohne Schlagwörter. Das ist enger als „All
+  Metadata“ in IEEE Xplore und „All fields“ in arXiv; die Trefferzahlen der
+  Datenbanken sind deshalb nicht direkt vergleichbar.
+- Sammlung: Die Beschränkung auf die Full-Text Collection schließt Nachweise
+  anderer Verlage im ACM Guide aus. Der Nutzer begründet das mit der
+  Vermeidung von Dubletten zu anderen Datenbanken. Die Entscheidung ist dem
+  Betreuer nicht vorgelegt.
 - Die Treffer sind nicht aufgelistet.
 
 ## 8. Rückwärts- und Vorwärtssuche
