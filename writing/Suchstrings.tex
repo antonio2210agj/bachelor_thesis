@@ -3,73 +3,87 @@
 \usepackage[utf8]{inputenc}
 \usepackage[ngerman]{babel}
 \usepackage{lmodern}
-\usepackage[margin=2.2cm]{geometry}
+\usepackage[margin=2.4cm]{geometry}
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage{array}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{titlesec}
 \usepackage[hidelinks]{hyperref}
 
+% Abstände
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.5em}
-\setlist[itemize]{leftmargin=*,itemsep=0.15em,topsep=0.2em}
+\setlength{\parskip}{0.6em}
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.25em,topsep=0.3em,parsep=0pt}
 \renewcommand{\arraystretch}{1.25}
 \emergencystretch=3em
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.8em}{0.5em}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{1.3em}{0.3em}
 
-% Platzhalter: vor dem Versenden alle \offen{...} durch die echten Angaben
-% ersetzen. Im PDF erscheinen sie fett in eckigen Klammern.
-\newcommand{\offen}[1]{\textbf{[#1]}}
+% Tabellen mit gleichem Abstand davor und danach
+\newenvironment{tabelle}{\par\vspace{0.3em}\noindent\ignorespaces}{\unskip\par\vspace{0.5em}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
 
-\title{Überarbeitete Suchstrategie\\
-\large Literaturrecherche zur Bachelorarbeit}
-\author{Marco Garcia Jung}
-\date{02.12.2026}
+% Suchbegriffe: \q{TabPFN} ergibt "TabPFN" in Schreibmaschinenschrift
+\newcommand{\q}[1]{\textquotedbl #1\textquotedbl}
+\newcommand{\code}[1]{{\ttfamily\small #1}}
 
 \begin{document}
-\maketitle
 
-\section*{1. Suchblöcke}
+{\LARGE\bfseries Überarbeitete Suchstrategie\par}
+\vspace{0.3em}
+{\large Literaturrecherche zur Bachelorarbeit\par}
+\vspace{0.3em}
+Marco Garcia Jung \quad|\quad Stand: 02.12.2026
+\vspace{0.4em}
+\hrule
 
+\section{Suchblöcke}
 
-\textbf{A -- Tabular Foundation Models}
-\begin{verbatim}
-("TabPFN" OR "tabular foundation model" OR "tabular foundation models"
- OR "prior-data fitted")
-\end{verbatim}
-
-\textbf{B -- Gradient Boosting}
-\begin{verbatim}
-("gradient boosting" OR "gradient boosted trees" OR "gradient-boosted trees"
- OR "GBDT" OR "LightGBM" OR "XGBoost" OR "CatBoost")
-\end{verbatim}
-
-\textbf{C -- Fehlende Merkmalswerte}
-\begin{verbatim}
-("missing values" OR "missing data" OR "missingness" OR "incomplete data"
- OR "imputation" OR "MCAR" OR "MAR" OR "MNAR"
- OR "missing completely at random" OR "missing at random"
- OR "missing not at random")
-\end{verbatim}
-
-\textbf{D -- Weitere Datenqualität (angedacht)}
-\begin{verbatim}
-("data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption")
-\end{verbatim}
+\begin{tabelle}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{3.6cm}>{\ttfamily\small\raggedright\arraybackslash}X@{}}
+\toprule
+\normalfont\normalsize Block & \normalfont\normalsize Suchbegriffe \\
+\midrule
+A -- Tabular Foundation Models &
+(\q{TabPFN} OR \q{tabular foundation model} OR \q{tabular foundation models}
+OR \q{prior-data fitted}) \\
+B -- Gradient Boosting &
+(\q{gradient boosting} OR \q{gradient boosted trees} OR
+\q{gradient-boosted trees} OR \q{GBDT} OR \q{LightGBM} OR \q{XGBoost} OR
+\q{CatBoost}) \\
+C -- Fehlende Merkmalswerte &
+(\q{missing values} OR \q{missing data} OR \q{missingness} OR
+\q{incomplete data} OR \q{imputation} OR \q{MCAR} OR \q{MAR} OR \q{MNAR} OR
+\q{missing completely at random} OR \q{missing at random} OR
+\q{missing not at random}) \\
+D -- Weitere Datenqualität (angedacht) &
+(\q{data quality} OR \q{noisy data} OR \q{noise} OR \q{outliers} OR
+\q{corruption}) \\
+\bottomrule
+\end{tabularx}
+\end{tabelle}
 
 Block D greift die Begriffe auf, die du im Gespräch genannt hattest. Sie
 bezeichnen keine fehlenden Merkmalswerte, deshalb stehen sie nicht in Block C,
 sondern in einem eigenen Block, der für beide Modellansätze gleich ist.
 
-\section*{2. Suchen}
+\section{Suchen}
 
-\begin{tabular}{@{}llll@{}}
-\hline
+\begin{tabelle}
+\begin{tabularx}{\textwidth}{@{}lllL@{}}
+\toprule
 Suche & Kombination & Erweitert um Block D & Zweck \\
-\hline
-H1 & A AND B AND C & (A AND B AND (C OR D)) & Kernsuche: beide Modellansätze \\
-H2 & A AND C & (A AND (C OR D)) & Strang Tabular Foundation Models \\
-H3 & B AND C & (B AND (C OR D)) & Strang Gradient Boosting \\
-\hline
-\end{tabular}
+\midrule
+H1 & A AND B AND C & A AND B AND (C OR D) & Kernsuche: beide Modellansätze \\
+H2 & A AND C & A AND (C OR D) & Strang Tabular Foundation Models \\
+H3 & B AND C & B AND (C OR D) & Strang Gradient Boosting \\
+\bottomrule
+\end{tabularx}
+\end{tabelle}
 
 Die beiden Modellblöcke verknüpfe ich in H1 mit AND statt mit OR. H2 und H3
 führe ich zusätzlich einzeln durch, um wichtige Arbeiten nicht zu verpassen:
@@ -83,20 +97,26 @@ weiteres Datenqualitätsmerkmal zugleich nennen. Ich habe jede Suche einmal
 ohne und einmal mit Block D durchgeführt. In der Treffertabelle steht die
 Zahl mit Block D in Klammern.
 
-\section*{3. Zeitraum}
+\section{Zeitraum}
 
-\begin{itemize}
-  \item H1 und H2: 2021 bis zum Abfragedatum. Der Begriff
-  \glqq prior-data fitted\grqq{} geht auf den PFN-Preprint vom Dezember 2021
-  zurück; der erste TabPFN-Preprint folgte 2022.
-  \item H3: 2016 bis zum Abfragedatum. 2016 ist XGBoost erschienen,
-  die früheste der in Block B genannten Bibliotheken.
-\end{itemize}
+\begin{tabelle}
+\begin{tabularx}{\textwidth}{@{}llL@{}}
+\toprule
+Suche & Zeitraum & Begründung \\
+\midrule
+H1, H2 & 2021 bis Abfragedatum & Der Begriff \glqq prior-data fitted\grqq{}
+geht auf den PFN-Preprint vom Dezember 2021 zurück; der erste TabPFN-Preprint
+folgte 2022. \\
+H3 & 2016 bis Abfragedatum & 2016 ist XGBoost erschienen, die früheste der in
+Block B genannten Bibliotheken. \\
+\bottomrule
+\end{tabularx}
+\end{tabelle}
 
 Ältere Grundlagenarbeiten ergänze ich gezielt und dokumentiere sie getrennt
 von der Datenbanksuche.
 
-\section*{4. Graue Literatur}
+\section{Graue Literatur}
 
 Ich orientiere mich an deiner Folie \glqq Welche Literatur?\grqq: Preprints
 nur, wenn es keine publizierte Fassung gibt.
@@ -110,53 +130,56 @@ nur, wenn es keine publizierte Fassung gibt.
   Studien ein.
 \end{itemize}
 
-\section*{5. Datenbanken und Treffer}
+\section{Datenbanken und Treffer}
 
 Hauptsuche: DBLP, arXiv, IEEE Xplore, ACM Digital Library, Web of Science,
 EBSCO und AISeL. Google Scholar nutze ich nur noch ergänzend und nicht für
 die Trefferzahlen.
 
-Treffer je Suche; in Klammern die Zahl mit Block D:
-
-\begin{tabular}{@{}llllll@{}}
-\hline
-Datenbank & Abfragedatum & Suchfelder & H1 & H2 & H3 \\
-\hline
-DBLP & 01.12.2026 & bibliogr. Angaben & 0 (0) & 0 (4) & 18 (35) \\
+\begin{tabelle}
+\begin{tabularx}{\textwidth}{@{}llLrrr@{}}
+\toprule
+Datenbank & Abfrage & Suchfelder & H1 & H2 & H3 \\
+\midrule
+DBLP & 01.12.2026 & bibliografische Angaben & 0 (0) & 0 (4) & 18 (35) \\
 arXiv & 02.12.2026 & All fields & 5 (8) & 36 (69) & 174 (462) \\
 IEEE Xplore & 02.12.2026 & All Metadata & 8 (15) & 10 (24) & 2\,732 (6\,696) \\
 ACM Digital Library & 02.12.2026 & Titel, Abstract & 0 (0) & 1 (2) & 60 (145) \\
 Web of Science & 02.12.2026 & Topic (TS=) & 11 (17) & 22 (47) & 1\,374 (3\,759) \\
 EBSCO & 02.12.2026 & TI, AB, KW & 0 (0) & 0 (0) & 72 (230) \\
 AISeL & 02.12.2026 & All Fields & 2 (2) & 3 (3) & 165 (317) \\
-\hline
-\end{tabular}
+\bottomrule
+\end{tabularx}
+\end{tabelle}
 
-Die Trefferzahlen der Datenbanken sind nicht direkt vergleichbar, weil sich
+Angegeben ist die Trefferzahl je Suche, in Klammern die Zahl mit Block D.
+Die Zahlen sind zwischen den Datenbanken nicht direkt vergleichbar, weil sich
 die durchsuchten Felder unterscheiden, und nicht addierbar, weil dieselbe
-Arbeit in mehreren Datenbanken vorkommen kann. Die Treffer sind gezählt,
-aber noch nicht gesichtet.
+Arbeit in mehreren Datenbanken vorkommen kann. Die Treffer sind gezählt, aber
+noch nicht gesichtet.
 
-\section*{6. Umsetzung in den Datenbanken}
+\clearpage
+\section{Umsetzung in den Datenbanken}
 
 In IEEE Xplore, ACM Digital Library, Web of Science und EBSCO habe ich die
 Suchstrings mit Klammern, AND, OR und Phrasen unverändert eingegeben und nur
 die Feldangabe angepasst. In arXiv und AISeL steht jeder Block in einer
 eigenen Suchzeile, die Zeilen sind mit AND verknüpft. In DBLP musste ich die
-Suchen zerlegen (siehe unten).
+Suchen zerlegen (siehe Anhang).
 
-\begin{tabular}{@{}>{\raggedright}p{2.7cm}>{\raggedright}p{5.6cm}>{\raggedright\arraybackslash}p{7.2cm}@{}}
-\hline
+\begin{tabelle}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{2.7cm}>{\raggedright}p{5.3cm}L@{}}
+\toprule
 Datenbank & Suchmodus und Felder & Zeitraum und Besonderheiten \\
-\hline
+\midrule
 arXiv & Erweiterte Suche, \glqq All fields\grqq &
 Datumsbereich 2021 bzw. 2016 bis Ende 2026 \\
 IEEE Xplore & Command Search, \glqq All Metadata\grqq{} vor jedem Begriff &
 Jahresfilter \\
-ACM Digital Library & Feldpräfixe \texttt{Title:} und \texttt{Abstract:} &
+ACM Digital Library & Feldpräfixe \code{Title:} und \code{Abstract:} &
 Publikationsdatum; nur die voreingestellte \glqq ACM Full-Text
 Collection\grqq, ohne \glqq ACM Guide to Computing Literature\grqq \\
-Web of Science & Core Collection, \texttt{TS=} (Titel, Abstract,
+Web of Science & Core Collection, \code{TS=} (Titel, Abstract,
 Schlagwörter) & Publikationsjahre \\
 EBSCO & EBSCOhost, Business Source Complete; Titel (TI), Abstract (AB),
 Schlagwörter (KW) & Publikationsdatum; ohne Volltextfilter und ohne Filter
@@ -167,10 +190,12 @@ Fields\grqq{} schließt den Volltext ein und ist breiter als die Felder der
 anderen Datenbanken \\
 DBLP & Einfache Suche, bibliografische Angaben &
 Jahre an den Ergebnislisten geprüft; Suchen in Teilsuchen zerlegt \\
-\hline
-\end{tabular}
+\bottomrule
+\end{tabularx}
+\end{tabelle}
 
-\subsection*{DBLP: Umsetzung der Suchen}
+\appendix
+\section*{Anhang: Umsetzung der Suchen in DBLP}
 
 DBLP kennt keine Phrasensuche und keine Operatoren AND und OR. Ein
 Leerzeichen bedeutet AND, ein senkrechter Strich bedeutet OR zwischen
@@ -180,36 +205,44 @@ lässt sich deshalb nicht in eine einzige Eingabe schreiben. Ich habe die
 Blöcke A und B auf Teilsuchen verteilt und an jede Teilsuche den ganzen
 Block C angehängt.
 
-Block C in DBLP, in der Tabelle als [C] abgekürzt:
-\begin{verbatim}
-missing|incomplete|imputation|MCAR$|MAR$|MNAR$
-\end{verbatim}
+\begin{tabelle}
+\begin{tabularx}{\textwidth}{@{}lL@{}}
+\toprule
+Baustein & Eingabe in DBLP \\
+\midrule
+Block C, unten als [C] abgekürzt &
+\code{missing|incomplete|imputation|MCAR\$|MAR\$|MNAR\$} \\
+Mit Block D zusätzlich angehängt &
+\code{|noisy|noise|outlier|corruption} \\
+\bottomrule
+\end{tabularx}
+\end{tabelle}
 
-Mit Block D wird daran angehängt:
-\begin{verbatim}
-|noisy|noise|outlier|corruption
-\end{verbatim}
-
-\begin{tabular}{@{}llp{4.8cm}rr@{}}
-\hline
+\begin{tabelle}
+\begin{tabularx}{\textwidth}{@{}llLrr@{}}
+\toprule
 Nr. & Eingabe in DBLP & Deckt aus dem Block ab & ohne D & mit D \\
-\hline
-T1 & \verb+TabPFN [C]+ & TabPFN & 0 & 1 \\
-T2 & \verb+tabular foundation [C]+ & tabular foundation model(s) & 0 & 2 \\
-T3 & \verb+prior-data fitted [C]+ & prior-data fitted & 0 & 1 \\
-\hline
+\midrule
+T1 & \code{TabPFN [C]} & TabPFN & 0 & 1 \\
+T2 & \code{tabular foundation [C]} & tabular foundation model(s) & 0 & 2 \\
+T3 & \code{prior-data fitted [C]} & prior-data fitted & 0 & 1 \\
+\addlinespace
  & \textbf{H2} = T1 + T2 + T3 & & \textbf{0} & \textbf{4} \\
-\hline
-T4 & \verb+GBDT|LightGBM|XGBoost|CatBoost [C]+ & GBDT, LightGBM, XGBoost, CatBoost & 14 & 23 \\
-T5 & \verb+gradient boosting|boosted [C]+ & gradient boosting, gradient boosted trees & 5 & 14 \\
+\midrule
+T4 & \code{GBDT|LightGBM|XGBoost|CatBoost [C]} & GBDT, LightGBM, XGBoost,
+CatBoost & 14 & 23 \\
+T5 & \code{gradient boosting|boosted [C]} & gradient boosting, gradient
+boosted trees & 5 & 14 \\
  & Treffer von 2015, außerhalb des Zeitraums & & $-1$ & $-1$ \\
  & Treffer, der in T4 und T5 vorkommt & & 0 & $-1$ \\
-\hline
+\addlinespace
  & \textbf{H3} = T4 + T5 mit Abzügen & & \textbf{18} & \textbf{35} \\
-\hline
-\end{tabular}
+\bottomrule
+\end{tabularx}
+\end{tabelle}
 
-\textbf{Warum die Aufteilung die Suchen abdeckt:}
+\subsection*{Warum die Aufteilung die Suchen abdeckt}
+
 \begin{itemize}
   \item Jeder Begriff aus Block A steht in genau einer der Teilsuchen T1 bis
   T3, jeder Begriff aus Block B in T4 oder T5. Jede Teilsuche enthält den
@@ -219,18 +252,19 @@ T5 & \verb+gradient boosting|boosted [C]+ & gradient boosting, gradient boosted 
   aus A, B und C enthalten und wäre damit auch ein Treffer von H2. H2 hat
   ohne Block D keinen Treffer, also auch H1 nicht. Mit Block D enthält
   keiner der vier Treffer von H2 einen Begriff aus Block B.
-  \item Das Wort \verb+missing+ deckt als Wortanfang missing values, missing
+  \item Das Wort \code{missing} deckt als Wortanfang missing values, missing
   data, missingness und die ausgeschriebenen Fehlmechanismen ab,
-  \verb+incomplete+ deckt incomplete data ab.
+  \code{incomplete} deckt incomplete data ab.
 \end{itemize}
 
-\textbf{Grenzen der Umsetzung in DBLP:}
+\subsection*{Grenzen der Umsetzung in DBLP}
+
 \begin{itemize}
   \item DBLP durchsucht nur bibliografische Angaben, keine Abstracts. Die
   Trefferzahlen sind deshalb klein.
   \item Aus Phrasen werden einzelne Wörter, die an beliebiger Stelle stehen
   können. Die Teilsuchen sind eine Annäherung an die Suchstrings.
-  \item \verb+imputation+ findet keine anderen Wortformen wie imputed.
+  \item \code{imputation} findet keine anderen Wortformen wie imputed.
   \glqq data quality\grqq{} aus Block D habe ich in DBLP nicht abgefragt.
   \item Einen Jahresfilter habe ich nicht gesetzt, sondern die Jahre an den
   Ergebnislisten geprüft.
