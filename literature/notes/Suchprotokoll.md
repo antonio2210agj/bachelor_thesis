@@ -1175,10 +1175,14 @@ Abweichungen und offene Punkte:
 - Suchfelder: Titel und Abstract, ohne Schlagwörter. Das ist enger als „All
   Metadata“ in IEEE Xplore und „All fields“ in arXiv; die Trefferzahlen der
   Datenbanken sind deshalb nicht direkt vergleichbar.
-- Sammlung: Die Beschränkung auf die Full-Text Collection schließt Nachweise
-  anderer Verlage im ACM Guide aus. Der Nutzer begründet das mit der
-  Vermeidung von Dubletten zu anderen Datenbanken. Die Entscheidung ist dem
-  Betreuer nicht vorgelegt.
+- Sammlung: Laut Nutzer (Nachtrag vom 02.12.2026) hat ACM die Suche von sich
+  aus auf die Full-Text Collection begrenzt; er hat diese Voreinstellung
+  beibehalten und den ACM Guide nicht zusätzlich einbezogen. Nachweise
+  anderer Verlage im ACM Guide sind damit nicht erfasst. Dass dies die
+  Voreinstellung ist, ist nicht an der ACM-Hilfe geprüft.
+- Suchfelder im Vergleich: In IEEE Xplore wurde „All Metadata“ durchsucht,
+  in ACM nur Titel und Abstract. Eine Wiederholung der IEEE-Suchen mit Titel
+  und Abstract würde beide vergleichbar machen; sie ist nicht durchgeführt.
 - Die Treffer sind nicht aufgelistet.
 
 ## 8. Rückwärts- und Vorwärtssuche
