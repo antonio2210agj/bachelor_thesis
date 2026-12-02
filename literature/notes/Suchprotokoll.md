@@ -1050,6 +1050,8 @@ entsprechen wörtlich Abschnitt 3.0a. Für die Suchen mit Block D steht in der
 Zeile von Block C zusätzlich
 `OR "data quality" OR "noisy data" OR "noise" OR "outliers" OR "corruption"`.
 
+Alle sechs Eingaben (H1 bis H3, jeweils ohne und mit Block D) stehen im Wortlaut in [Suchstrings_Hauptsuche.md](./Suchstrings_Hauptsuche.md), so wie der Nutzer sie am 02.12.2026 zusammengestellt hat.
+
 | Suche | Zeilen | Zeitraum | Treffer ohne D | Treffer mit D |
 |---|---|---|---|---|
 | H1 | A, AND B, AND C | 2021 bis 2026 | 5 | 8 |
@@ -1108,8 +1110,7 @@ AND ("All Metadata":"gradient boosting" OR "All Metadata":"gradient boosted tree
 AND ("All Metadata":"missing values" OR "All Metadata":"missing data" OR "All Metadata":"missingness" OR "All Metadata":"incomplete data" OR "All Metadata":"imputation" OR "All Metadata":"MCAR" OR "All Metadata":"MAR" OR "All Metadata":"MNAR" OR "All Metadata":"missing completely at random" OR "All Metadata":"missing at random" OR "All Metadata":"missing not at random")
 ```
 
-Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
-mitgeteilt; laut Nutzer wurden die Blöcke unverändert übernommen.
+Alle sechs Eingaben (H1 bis H3, jeweils ohne und mit Block D) stehen im Wortlaut in [Suchstrings_Hauptsuche.md](./Suchstrings_Hauptsuche.md), so wie der Nutzer sie am 02.12.2026 zusammengestellt hat.
 
 | Suche | Zeitraum | Treffer ohne D | Treffer mit D |
 |---|---|---|---|
@@ -1158,8 +1159,7 @@ AND (Title:("missing values" OR "missing data" OR "missingness" OR "incomplete d
  OR Abstract:("missing values" OR "missing data" OR "missingness" OR "incomplete data" OR "imputation" OR "MCAR" OR "MAR" OR "MNAR" OR "missing completely at random" OR "missing at random" OR "missing not at random"))
 ```
 
-Die Eingaben für H2, H3 und die Varianten mit Block D sind nicht im Wortlaut
-mitgeteilt.
+Alle sechs Eingaben (H1 bis H3, jeweils ohne und mit Block D) stehen im Wortlaut in [Suchstrings_Hauptsuche.md](./Suchstrings_Hauptsuche.md), so wie der Nutzer sie am 02.12.2026 zusammengestellt hat.
 
 | Suche | Zeitraum | Treffer ohne D | Treffer mit D |
 |---|---|---|---|
