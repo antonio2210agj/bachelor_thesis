@@ -3,7 +3,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage[ngerman]{babel}
 \usepackage{lmodern}
-\usepackage[margin=2.4cm]{geometry}
+\usepackage[margin=2.2cm]{geometry}
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage{array}
@@ -19,7 +19,7 @@
 \renewcommand{\arraystretch}{1.25}
 \emergencystretch=3em
 \titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
-\titlespacing*{\section}{0pt}{1.8em}{0.5em}
+\titlespacing*{\section}{0pt}{1.4em}{0.4em}
 \titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
 \titlespacing*{\subsection}{0pt}{1.3em}{0.3em}
 
@@ -33,13 +33,9 @@
 
 \begin{document}
 
-{\LARGE\bfseries Überarbeitete Suchstrategie\par}
-\vspace{0.3em}
-{\large Literaturrecherche zur Bachelorarbeit\par}
-\vspace{0.3em}
-Marco Garcia Jung \quad|\quad Stand: 02.12.2026
-\vspace{0.4em}
-\hrule
+{\Large\bfseries Überarbeitete Suchstrategie für die Literaturrecherche\par}
+\vspace{0.2em}
+Marco Garcia Jung, 2. Dezember 2026
 
 \section{Suchblöcke}
 
@@ -85,11 +81,6 @@ H3 & B AND C & B AND (C OR D) & Strang Gradient Boosting \\
 \end{tabularx}
 \end{tabelle}
 
-Die beiden Modellblöcke verknüpfe ich in H1 mit AND statt mit OR. H2 und H3
-führe ich zusätzlich einzeln durch, um wichtige Arbeiten nicht zu verpassen:
-H1 findet nur Arbeiten, die beide Modellansätze nennen. Arbeiten, die
-fehlende Merkmalswerte nur bei einem der beiden Ansätze untersuchen, würden
-sonst fehlen.
 
 Block D verknüpfe ich mit OR mit Block C, weil eine zusätzliche
 AND-Verknüpfung nur Arbeiten finden würde, die fehlende Werte und ein
@@ -105,24 +96,15 @@ Zahl mit Block D in Klammern.
   zurück; der erste TabPFN-Preprint folgte 2022.
   \item H3: 2016 bis zum Abfragedatum. 2016 ist XGBoost erschienen, die
   früheste der in Block B genannten Bibliotheken.
+  \item Ältere Grundlagenarbeiten ergänze ich gezielt außerhalb der
+  Datenbanksuche.
 \end{itemize}
-
-Ältere Grundlagenarbeiten ergänze ich gezielt und dokumentiere sie getrennt
-von der Datenbanksuche.
 
 \section{Graue Literatur}
 
-Ich orientiere mich an deiner Folie \glqq Welche Literatur?\grqq: Preprints
-nur, wenn es keine publizierte Fassung gibt.
-
-\begin{itemize}
-  \item arXiv-Preprints und technische Berichte nehme ich auf, wenn sie meine
-  Einschlusskriterien erfüllen und es keine publizierte Fassung gibt. Ich
-  kennzeichne sie als nicht begutachtet.
-  \item Gibt es eine begutachtete Fassung, verwende ich diese.
-  \item Berichte der Modellentwickler ordne ich getrennt von unabhängigen
-  Studien ein.
-\end{itemize}
+arXiv-Preprints beziehe ich in die Suche ein. Wie auf deiner Folie
+\glqq Welche Literatur?\grqq{} verwende ich einen Preprint nur, wenn es keine
+publizierte Fassung gibt, und kennzeichne ihn als nicht begutachtet.
 
 \section{Datenbanken und Treffer}
 
